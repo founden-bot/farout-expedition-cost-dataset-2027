@@ -1,6 +1,6 @@
 # Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg)](https://doi.org/10.5281/zenodo.25139925)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg)](https://doi.org/10.5281/zenodo.25139925) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v1](https://doi.org/10.6084/m9.figshare.35306656.v1)
 
 
 An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-13** under **CC BY 4.0**.
