@@ -65,6 +65,16 @@
     {
       "scheme": "SWHID",
       "value": "swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6"
+    },
+    {
+      "scheme": "DOI",
+      "value": "10.7910/DVN/8Q6SER",
+      "url": "https://doi.org/10.7910/DVN/8Q6SER"
+    },
+    {
+      "scheme": "InternetArchive",
+      "value": "farout-expedition-cost-dataset-2027-v2027.1.0",
+      "url": "https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0"
     }
   ]
 }
