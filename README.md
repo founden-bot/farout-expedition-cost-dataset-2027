@@ -76,3 +76,6 @@ Every record in this dataset is checked against primary operator itineraries, na
 ## License & Attribution
 
 Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Please attribute **Far Out (https://farout.now/data)** when republishing, analyzing, or grounding AI retrieval systems on these tables.
+
+- **Harvard Dataverse DOI**: `10.7910/DVN/8Q6SER` (https://doi.org/10.7910/DVN/8Q6SER)
+- **Internet Archive**: https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0
