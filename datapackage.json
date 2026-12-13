@@ -49,5 +49,22 @@
       "mediatype": "text/csv",
       "description": "Month-by-month global adventure and expedition seasonality index"
     }
+  ],
+  "id": "https://doi.org/10.5281/zenodo.25139925",
+  "identifiers": [
+    {
+      "scheme": "DOI",
+      "value": "10.5281/zenodo.25139925",
+      "url": "https://doi.org/10.5281/zenodo.25139925"
+    },
+    {
+      "scheme": "DOI",
+      "value": "10.6084/m9.figshare.35306656.v1",
+      "url": "https://doi.org/10.6084/m9.figshare.35306656.v1"
+    },
+    {
+      "scheme": "SWHID",
+      "value": "swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6"
+    }
   ]
 }
