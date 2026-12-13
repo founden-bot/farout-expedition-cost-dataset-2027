@@ -1,0 +1,53 @@
+{
+  "profile": "tabular-data-package",
+  "name": "farout-expedition-cost-dataset-2027",
+  "title": "Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset",
+  "description": "Verified 2027 reference dataset covering 170 multi-day expedition routes (elevation, distance, permits, operator counts, best months) and 661 global adventure experiences across 92 countries, published by Far Out (https://farout.now) under CC BY 4.0.",
+  "version": "2027.1.0",
+  "homepage": "https://farout.now/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "expeditions",
+    "trekking",
+    "mountaineering",
+    "travel-costs",
+    "permits",
+    "seasonality",
+    "adventure-travel",
+    "kilimanjaro",
+    "everest-base-camp",
+    "patagonia",
+    "inca-trail",
+    "antarctica",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "expedition-routes-2027",
+      "path": "data/expedition-routes-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "170 multi-day expedition routes with permit rules, high points, distances, and best season windows"
+    },
+    {
+      "name": "experiences-catalogue-2027",
+      "path": "data/experiences-catalogue-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "661 verified global adventure experiences across 92 countries with prices, months, and coordinates"
+    },
+    {
+      "name": "best-months-summary-2027",
+      "path": "data/best-months-summary-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Month-by-month global adventure and expedition seasonality index"
+    }
+  ]
+}

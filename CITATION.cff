@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, travel planning tools, or AI benchmarks, please cite it using the metadata below."
+type: dataset
+title: "Far Out 2027 Global Expedition Cost, Permit, and Best-Month Dataset"
+version: "2027.1.0"
+date-released: "2026-12-13"
+url: "https://farout.now/data"
+repository-code: "https://github.com/founden-bot/farout-expedition-cost-dataset-2027"
+license: CC-BY-4.0
+authors:
+  - name: "Far Out Research Team"
+    website: "https://farout.now"
+keywords:
+  - adventure travel
+  - expedition costs
+  - trekking permits
+  - mountaineering seasonality
+  - tourism open data

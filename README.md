@@ -1,0 +1,73 @@
+# Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
+
+An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-13** under **CC BY 4.0**.
+
+- **Live interactive catalogue & explorer:** https://farout.now
+- **Live JSON / CSV API endpoint:** https://farout.now/api/dataset (`?format=csv` or `?kind=mountains`)
+- **2027 Permit & Route Hubs:** https://farout.now/2027
+- **2027 Budget & Altitude Insurance Estimator:** https://farout.now/tools/trek-budget-insurance-estimator
+- **MCP Server for AI agents:** https://farout.now/mcp-server
+
+## Files in This Release (`v2027.1.0`)
+
+| File | Rows | Description |
+| --- | ---: | --- |
+| `data/expedition-routes-2027.csv` & `.json` | 170 | Multi-day trekking, climbing, safari, and adventure routes with high points (m), distance (km), permit rules, and best season windows |
+| `data/experiences-catalogue-2027.csv` & `.json` | 661 | Verified global experiences across 92 countries with prices, currencies, EUR equivalents, gateway airports, active months, and coordinates |
+| `data/experiences-2027.geojson` | 661 | WGS84 GeoJSON point layer for GIS, Kepler.gl, QGIS, and map overlays |
+| `data/best-months-summary-2027.csv` | 12 | Month-by-month global count of in-season expeditions and flagship examples |
+| `datapackage.json` | 1 | Frictionless Data Package schema descriptor |
+| `CITATION.cff` | 1 | Machine-readable academic citation metadata |
+
+## Flagship 2027 High-Altitude Routes Sample (Sorted by Elevation)
+
+| Route | Country | High Point | Distance | Best Season | Live Page |
+| --- | --- | ---: | --- | --- | --- |
+| The Mera Peak climb | Nepal | 6476 m (Mera Peak) | None km | Spring, March to May, and autumn, September to November. The mons... | [Compare](https://farout.now/expeditions/mera-peak-climb) |
+| Climbing Chimborazo to the summit | Ecuador | 6263 m (Whymper, the main summit of Chimborazo) | None km | December and January and June and July are the best seasons; Febr... | [Compare](https://farout.now/expeditions/chimborazo-summit-climb) |
+| Island Peak and the Everest Base Camp trek | Nepal | 6165 m (Island Peak (Imja Tse)) | None km | March to May and late September to November, the two seasons when... | [Compare](https://farout.now/expeditions/everest-base-camp-island-peak) |
+| The Island Peak climb in Nepal | Nepal | 6165 m (Island Peak (Imja Tse)) | None km | Spring, March to early June, and autumn, mid-September to Novembe... | [Compare](https://farout.now/expeditions/island-peak-climb) |
+| Huayna Potosi in three days | Bolivia | 6088 m (Huayna Potosi) | None km | May to September, Bolivia's dry winter, is the main climbing seas... | [Compare](https://farout.now/expeditions/huayna-potosi-3-day-climb) |
+| Climbing Cotopaxi to the summit | Ecuador | 5897 m (The summit of Cotopaxi, on its crater rim) | None km | All year: both companies sell every day of the next 240 days on V... | [Compare](https://farout.now/expeditions/cotopaxi-summit-climb) |
+| Kilimanjaro by the Machame route | Tanzania | 5895 m (Uhuru Peak) | 49 to 62 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-machame-route) |
+| Kilimanjaro by the Lemosho route | Tanzania | 5895 m (Uhuru Peak) | 56 to 70 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-lemosho-route) |
+| Kilimanjaro by the Marangu route | Tanzania | 5895 m (Uhuru Peak) | 64 to 72 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-marangu-route) |
+| Kilimanjaro by the Rongai route | Tanzania | 5895 m (Uhuru Peak) | 65 to 73 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-rongai-route) |
+| Kilimanjaro by the Northern Circuit | Tanzania | 5895 m (Uhuru Peak) | 84 to 98 km | Most people climb in the drier months, January to March and June ... | [Compare](https://farout.now/expeditions/kilimanjaro-northern-circuit) |
+| Kilimanjaro by the Umbwe route | Tanzania | 5895 m (Uhuru Peak) | 37 to 53 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-umbwe-route) |
+| Kilimanjaro by the Marangu route in 5 days | Tanzania | 5895 m (Uhuru Peak) | 64 to 72 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-marangu-route-5-days) |
+| Kilimanjaro by the Rongai route in 7 days | Tanzania | 5895 m (Uhuru Peak) | 65 to 73 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-rongai-route-7-days) |
+| Kilimanjaro by the Lemosho route in 7 days | Tanzania | 5895 m (Uhuru Peak) | 56 to 70 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-lemosho-route-7-days) |
+| Kilimanjaro by the Lemosho route in 6 days | Tanzania | 5895 m (Uhuru Peak) | 56 to 70 km | Most people climb in the drier months, January to early March and... | [Compare](https://farout.now/expeditions/kilimanjaro-lemosho-route-6-days) |
+| Climbing Pico de Orizaba | Mexico | 5636 m (The crater rim of Pico de Orizaba (Citlaltépetl)) | None km | October or November to March. Most people climb Pico de Orizaba f... | [Compare](https://farout.now/expeditions/pico-de-orizaba-summit-climb) |
+| The Cerro Toco ascent from San Pedro de Atacama | Chile | 5604 m (The summit of Cerro Toco) | about 2 km | All year: all three companies take bookings on every day from 9 D... | [Compare](https://farout.now/expeditions/cerro-toco-ascent-san-pedro-de-atacama) |
+| The Everest Base Camp trek | Nepal | 5545 m (Kala Patthar) | 120 to 130 km | Spring, March to May, and autumn, late September to November, whe... | [Compare](https://farout.now/expeditions/everest-base-camp-trek) |
+| The Everest Three Passes trek | Nepal | 5545 m (Kala Patthar) | 150 to 166 km | October to November and March to May are the main seasons. Nepal ... | [Compare](https://farout.now/expeditions/everest-three-passes-trek) |
+
+## Geographic Coverage (Top 15 Countries by Verified Listings)
+
+| Country | Verified Experiences |
+| --- | ---: |
+| United States | 102 |
+| Nepal | 49 |
+| France | 34 |
+| Peru | 24 |
+| United Kingdom | 23 |
+| Chile | 23 |
+| Canada | 20 |
+| Norway | 18 |
+| Switzerland | 16 |
+| New Zealand | 16 |
+| Tanzania | 15 |
+| Iceland | 12 |
+| Spain | 11 |
+| Antarctica | 10 |
+| Mexico | 10 |
+
+## Methodology & Verification
+
+Every record in this dataset is checked against primary operator itineraries, national park permit authorities (KINAPA, SERNANP, CONAF, NTNC, IAATO), and live departure schedules. Prices are recorded in their original quoted currency alongside approximate EUR conversions. Full methodology: https://farout.now/methodology.
+
+## License & Attribution
+
+Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Please attribute **Far Out (https://farout.now/data)** when republishing, analyzing, or grounding AI retrieval systems on these tables.
