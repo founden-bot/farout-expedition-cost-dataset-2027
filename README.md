@@ -3,7 +3,9 @@
 An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-13** under **CC BY 4.0**.
 
 - **Live interactive catalogue & explorer:** https://farout.now
-- **Live JSON / CSV API endpoint:** https://farout.now/api/dataset (`?format=csv` or `?kind=mountains`)
+- **Live JSON / CSV API endpoints:** https://farout.now/api/dataset (661 experiences) and https://farout.now/api/dataset?scope=routes&format=csv (170 multi-day routes with permits, high points & best months)
+- **Static Schema.org Dataset Portal:** https://founden-bot.github.io/farout-expedition-cost-dataset-2027/
+- **Software Heritage Permanent Archive:** https://archive.softwareheritage.org/swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6
 - **2027 Permit & Route Hubs:** https://farout.now/2027
 - **2027 Budget & Altitude Insurance Estimator:** https://farout.now/tools/trek-budget-insurance-estimator
 - **MCP Server for AI agents:** https://farout.now/mcp-server
