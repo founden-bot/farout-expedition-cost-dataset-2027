@@ -17,3 +17,19 @@ keywords:
   - mountaineering seasonality
   - tourism open data
 doi: 10.5281/zenodo.25139925
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25139925
+    description: "Zenodo (CERN) permanent archive v2027.1.0"
+  - type: doi
+    value: 10.6084/m9.figshare.35306656.v1
+    description: "Figshare permanent archive v2027.1.0"
+  - type: doi
+    value: 10.7910/DVN/8Q6SER
+    description: "Harvard Dataverse archive v2027.1.0"
+  - type: swh
+    value: swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6
+    description: "Software Heritage permanent snapshot"
+  - type: url
+    value: "https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0"
+    description: "Internet Archive open-data item"
