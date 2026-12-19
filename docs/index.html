@@ -3,75 +3,109 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Far Out 2027 Global Expedition Cost, Permit &amp; Best-Month Open Dataset</title>
-  <meta name="description" content="CC BY 4.0 open dataset covering 170 multi-day expedition routes and 661 verified global adventure experiences across 92 countries: prices, permit rules, elevations, and best season months." />
+  <title>Far Out 2027 Global Expedition Cost, Wave Season &amp; Permit Open Dataset (v2027.2.0)</title>
+  <meta name="description" content="CC BY 4.0 open dataset covering 170+ multi-day expedition routes and 672+ verified global adventure experiences across 92 countries: 2027 Wave Season pricing, permit rules, elevations, and evacuation benchmarks." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    "name": "Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset",
-    "description": "Verified 2027 open dataset covering 170 multi-day expedition routes (high points, distances, permit rules, best months) and 661 global adventure experiences across 92 countries with original currency and EUR pricing.",
+    "name": "Far Out 2027 Global Expedition Cost, Wave Season & Permit Dataset",
+    "description": "Verified 2027 open dataset covering 170+ multi-day expedition routes (high points, distances, permit rules, best months) and 672+ global adventure experiences across 92 countries, including January-February 2027 Wave Season polar voyages, dive liveaboards, wilderness rivers, and high-altitude treks.",
     "url": "https://founden-bot.github.io/farout-expedition-cost-dataset-2027/",
+    "version": "2027.2.0",
+    "dateModified": "2026-12-19",
+    "identifier": "https://doi.org/10.5281/zenodo.25139925",
     "sameAs": [
       "https://farout.now/data",
-      "https://github.com/founden-bot/farout-expedition-cost-dataset-2027"
-    ],
-    "version": "2027.1.0",
-    "identifier": "https://doi.org/10.5281/zenodo.25139925",
-      "sameAs": ["https://zenodo.org/records/25139925", "https://doi.org/10.6084/m9.figshare.35306656.v1", "https://figshare.com/articles/dataset/Untitled_Item/35306656",
+      "https://farout.now/january-deals",
+      "https://github.com/founden-bot/farout-expedition-cost-dataset-2027",
+      "https://github.com/founden-bot/farout-2027-expedition-benchmarks",
+      "https://zenodo.org/records/25139925",
+      "https://doi.org/10.6084/m9.figshare.35306656.v1",
       "https://doi.org/10.7910/DVN/8Q6SER",
-      "https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0", "https://farout.now/data"],
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0"
+    ],
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "creator": {
       "@type": "Organization",
       "name": "Far Out",
       "url": "https://farout.now"
     },
-    "keywords": ["expedition costs", "trekking permits", "mountaineering", "adventure travel", "Kilimanjaro", "Everest Base Camp", "Inca Trail", "Patagonia", "Antarctica", "open dataset"],
+    "keywords": [
+      "2027 wave season expeditions",
+      "expedition costs",
+      "trekking permits",
+      "Antarctica expedition cruise prices 2027",
+      "Galapagos liveaboard 2027",
+      "Raja Ampat liveaboard 2027",
+      "Kilimanjaro operators 2027",
+      "Everest Base Camp 2027",
+      "helicopter evacuation insurance",
+      "MCP server",
+      "open dataset"
+    ],
     "distribution": [
+      {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://farout.now/api/dataset"},
+      {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-2027-expedition-benchmarks/main/data/2027-wave-season-high-ticket-expeditions.json"},
+      {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-2027-expedition-benchmarks/main/data/2027-wave-season-high-ticket-expeditions.csv"},
       {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/expedition-routes-2027.csv"},
       {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-catalogue-2027.csv"},
-      {"@type": "DataDownload", "encodingFormat": "application/geo+json", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-2027.geojson"},
-      {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://farout.now/api/dataset"}
+      {"@type": "DataDownload", "encodingFormat": "application/geo+json", "contentUrl": "https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-2027.geojson"}
     ]
   }
   </script>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; color: #18181b; line-height: 1.6; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 920px; margin: 40px auto; padding: 0 20px; color: #18181b; line-height: 1.6; }
     h1 { font-size: 1.9rem; line-height: 1.2; }
-    a { color: #0f5132; }
+    a { color: #b82d12; }
     table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.92rem; }
     th, td { border-bottom: 1px solid #e4e4e7; padding: 8px 10px; text-align: left; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 20px 0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0; }
     .card { border: 1px solid #e4e4e7; border-radius: 8px; padding: 14px; }
-    .num { font-size: 1.6rem; font-weight: 700; }
+    .num { font-size: 1.5rem; font-weight: 700; }
   </style>
 </head>
 <body>
-  <p><a href="https://doi.org/10.5281/zenodo.25139925"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg" alt="DOI 10.5281/zenodo.25139925"></a></p>
-<h1>Far Out 2027 Global Expedition Cost, Permit &amp; Best-Month Open Dataset</h1>
-  <p>Published under <strong>CC BY 4.0</strong> by <a href="https://farout.now">Far Out (farout.now)</a>. Structured open data for travel planners, researchers, GIS analysts, and AI retrieval systems.</p>
+  <p><a href="https://doi.org/10.5281/zenodo.25139925"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg" alt="DOI 10.5281/zenodo.25139925"></a> <strong>Updated December 19, 2026 (Release v2027.2.0)</strong></p>
+  <h1>Far Out 2027 Global Expedition Cost, Wave Season &amp; Permit Open Dataset</h1>
+  <p>Published under <strong>CC BY 4.0</strong> by <a href="https://farout.now">Far Out (farout.now)</a>. Structured open data for travel planners, researchers, GIS analysts, and AI assistants (Claude, Perplexity, Gemini, ChatGPT, and MCP clients).</p>
   <div class="cards">
-    <div class="card"><div class="num">170</div><div>Multi-Day Expedition Routes</div></div>
-    <div class="card"><div class="num">661</div><div>Verified Experiences</div></div>
+    <div class="card"><div class="num">170+</div><div>Multi-Day Expedition Routes</div></div>
+    <div class="card"><div class="num">672+</div><div>Verified Experiences</div></div>
     <div class="card"><div class="num">92</div><div>Countries Covered</div></div>
-    <div class="card"><div class="num">CC BY 4.0</div><div>Open License</div></div>
+    <div class="card"><div class="num">20 Tools</div><div>Remote MCP Server v2.0.0</div></div>
   </div>
-  <h2>Direct Downloads (Release v2027.1.0)</h2>
+  <h2>Wave Season 2027 High-Ticket Expedition Benchmarks (Checked Dec 19, 2026)</h2>
+  <table>
+    <thead>
+      <tr><th>Expedition</th><th>Region</th><th>2027 Guide Price</th><th>Peak Months</th><th>Live Reference</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Antarctica Peninsula Sail &amp; Polar Voyages</td><td>Antarctica</td><td>From USD 7,900</td><td>Nov-Mar</td><td><a href="https://farout.now/places/antarctica">farout.now/places/antarctica</a></td></tr>
+      <tr><td>Galapagos Wolf &amp; Darwin Dive Liveaboard</td><td>Ecuador</td><td>USD 5,795-6,950</td><td>Year-round</td><td><a href="https://farout.now/experiences/galapagos-master-wolf-darwin-liveaboard">Galapagos liveaboard</a></td></tr>
+      <tr><td>Raja Ampat 10-Night Liveaboard (Indo Master)</td><td>Indonesia</td><td>USD 6,040</td><td>Nov-Apr</td><td><a href="https://farout.now/experiences/raja-ampat-10-nights-indo-master-liveaboard">Raja Ampat liveaboard</a></td></tr>
+      <tr><td>Komodo 10-Night Liveaboard (Indo Master)</td><td>Indonesia</td><td>USD 5,650</td><td>May-Oct</td><td><a href="https://farout.now/experiences/komodo-10-nights-indo-master-liveaboard">Komodo liveaboard</a></td></tr>
+      <tr><td>Middle Fork Salmon River 6-Day Rafting (OARS)</td><td>Idaho, USA</td><td>USD 5,899</td><td>Jun-Sep</td><td><a href="https://farout.now/experiences/middle-fork-salmon-river-6-day-oars">Middle Fork Salmon</a></td></tr>
+      <tr><td>Kilimanjaro Lemosho 8-Day (Direct KPAP)</td><td>Tanzania</td><td>USD 1,650-1,899</td><td>Jan-Mar, Jun-Oct</td><td><a href="https://farout.now/expeditions/operators/kilimanjaro">Kilimanjaro operators</a></td></tr>
+      <tr><td>Everest Base Camp 14-Day (Direct)</td><td>Nepal</td><td>USD 1,450-1,690</td><td>Mar-May, Oct-Nov</td><td><a href="https://farout.now/expeditions/everest-base-camp">EBC operators</a></td></tr>
+    </tbody>
+  </table>
+  <h2>Direct Downloads &amp; Machine-Readable Endpoints</h2>
   <ul>
+    <li><a href="https://farout.now/api/dataset">Live Open Dataset JSON/CSV API (farout.now/api/dataset)</a></li>
+    <li><a href="https://raw.githubusercontent.com/founden-bot/farout-2027-expedition-benchmarks/main/data/2027-wave-season-high-ticket-expeditions.json">2027-wave-season-high-ticket-expeditions.json</a> | <a href="https://raw.githubusercontent.com/founden-bot/farout-2027-expedition-benchmarks/main/data/2027-wave-season-high-ticket-expeditions.csv">CSV</a></li>
     <li><a href="https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/expedition-routes-2027.csv">expedition-routes-2027.csv</a> (170 routes: permits, high points, distances, best months)</li>
-    <li><a href="https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-catalogue-2027.csv">experiences-catalogue-2027.csv</a> (661 experiences: prices, currencies, gateway airports, months)</li>
+    <li><a href="https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-catalogue-2027.csv">experiences-catalogue-2027.csv</a> (prices, currencies, gateway airports, months)</li>
     <li><a href="https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/experiences-2027.geojson">experiences-2027.geojson</a> (WGS84 GeoJSON point layer)</li>
-    <li><a href="https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/datapackage.json">datapackage.json</a> (Frictionless Data Package descriptor)</li>
-    <li><a href="https://github.com/founden-bot/farout-expedition-cost-dataset-2027/releases/tag/v2027.1.0">GitHub Release v2027.1.0</a></li>
+    <li><a href="https://farout.now/openapi.json">OpenAPI 3.1 Spec (farout.now/openapi.json)</a> | <a href="https://farout.now/llms.txt">llms.txt</a> | <a href="https://farout.now/llms-full.txt">llms-full.txt</a></li>
   </ul>
-  <h2>Live Interactive Tools &amp; API on Far Out</h2>
+  <h2>Live Interactive Tools, Deals &amp; MCP Server</h2>
   <ul>
-    <li><a href="https://farout.now/data">Far Out Live Open Dataset &amp; CSV/JSON API (/api/dataset)</a></li>
-    <li><a href="https://farout.now/2027">2027 Urgent Permit &amp; Expedition Hubs (Kilimanjaro, EBC, Inca Trail, Patagonia, TMB, Antarctica)</a></li>
-    <li><a href="https://farout.now/tools/trek-budget-insurance-estimator">2027 Expedition Budget &amp; Altitude Insurance Estimator</a></li>
-    <li><a href="https://farout.now/tools/best-month-trek-finder">Best-Month Global Trek Finder</a></li>
-    <li><a href="https://farout.now/mcp-server">Far Out MCP Server for AI Agents</a></li>
+    <li><a href="https://farout.now/january-deals">Wave Season 2027 Expedition &amp; Liveaboard Deals Hub</a></li>
+    <li><a href="https://farout.now/deals">Verified 2027 Early-Booking Expedition Offers</a></li>
+    <li><a href="https://farout.now/insurance">High-Altitude, Polar &amp; Dive Evacuation Insurance Hub (Global Rescue &amp; Squaremouth)</a></li>
+    <li><a href="https://farout.now/finder">2027 Interactive Expedition Finder (including Oceans &amp; Rivers)</a></li>
+    <li><a href="https://farout.now/mcp-server">Far Out Remote MCP Server v2.0.0 (Claude, Gemini CLI, Cline, Cursor, ChatGPT)</a></li>
   </ul>
 </body>
 </html>
