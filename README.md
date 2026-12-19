@@ -3,7 +3,7 @@
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg)](https://doi.org/10.5281/zenodo.25139925) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v1](https://doi.org/10.6084/m9.figshare.35306656.v1)
 
 
-An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-13** under **CC BY 4.0**.
+An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-19 (`v2027.2.0`)** under **CC BY 4.0**.
 
 - **Live interactive catalogue & explorer:** https://farout.now
 - **Live JSON / CSV API endpoints:** https://farout.now/api/dataset (661 experiences) and https://farout.now/api/dataset?scope=routes&format=csv (170 multi-day routes with permits, high points & best months)
@@ -11,7 +11,9 @@ An open, verified reference dataset covering **170 multi-day expedition routes**
 - **Software Heritage Permanent Archive:** https://archive.softwareheritage.org/swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6
 - **2027 Permit & Route Hubs:** https://farout.now/2027
 - **2027 Budget & Altitude Insurance Estimator:** https://farout.now/tools/trek-budget-insurance-estimator
-- **MCP Server for AI agents:** https://farout.now/mcp-server
+- **Wave Season 2027 Deals & High-Ticket Benchmarks:** https://farout.now/january-deals and https://farout.now/deals
+- **High-Altitude, Polar & Dive Evacuation Insurance Hub:** https://farout.now/insurance
+- **Remote MCP Server v2.0.0 (20 read-only tools for Claude, Gemini CLI, Cline, Cursor, ChatGPT):** https://farout.now/mcp-server (`https://farout.now/api/mcp`, Official MCP Registry `now.farout/experiences`)
 
 ## Files in This Release (`v2027.1.0`)
 
