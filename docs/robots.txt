@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/sitemap.xml
