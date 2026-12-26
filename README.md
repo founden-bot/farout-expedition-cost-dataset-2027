@@ -11,7 +11,7 @@ Native-language 2027 multi-day expedition, winter-sun, TourRadar guaranteed-depa
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648953.svg)](https://doi.org/10.5281/zenodo.25648953) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v2](https://doi.org/10.6084/m9.figshare.35306656.v2)
 
 
-An open, verified reference dataset covering **660 guided adventure & multi-day expedition routes** across **4,336 live Viator, GetYourGuide, TourRadar, and DiscoverCars operator listings** (EN/ES/DE/FR), curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-26 (`v2027.4.0`)** under **CC BY 4.0**.
+An open, verified reference dataset covering **681 guided adventure & multi-day expedition routes across 58 destination operator hubs** across **4,336 live Viator, GetYourGuide, TourRadar, and DiscoverCars operator listings** (EN/ES/DE/FR), curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-26 (`v2027.4.0`)** under **CC BY 4.0**.
 
 
 - **Permanent Open-Data Mirrors:** [Zenodo DOI 10.5281/zenodo.25648953](https://doi.org/10.5281/zenodo.25648953) | [Figshare v2 DOI 10.6084/m9.figshare.35306656.v2](https://doi.org/10.6084/m9.figshare.35306656.v2) | [Internet Archive](https://archive.org/details/farout-winter-q1-2027-expedition-pricing-dataset) | [Dev.to 2027 Pricing Index](https://dev.to/faroutnow/winter-q1-2027-adventure-pricing-index-4336-live-operators-across-660-routes-viator-41b4)
@@ -19,7 +19,8 @@ An open, verified reference dataset covering **660 guided adventure & multi-day 
 - **Live JSON / CSV API endpoints:** https://farout.now/api/dataset (661 experiences) and https://farout.now/api/dataset?scope=routes&format=csv (170 multi-day routes with permits, high points & best months)
 - **Static Schema.org Dataset Portal:** https://founden-bot.github.io/farout-expedition-cost-dataset-2027/
 - **Software Heritage Permanent Archive:** https://archive.softwareheritage.org/swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6
-- **2027 Permit & Route Hubs:** https://farout.now/2027
+- **2027 Permit & Route Hubs:** https://farout.now/2027 | [58 Destination Operator Hubs](https://farout.now/expeditions/operators)
+- **Postman API Network (Public Workspace):** https://www.postman.com/faroutnow-3761510/farout-2027-expedition-adventure-api/overview
 - **2027 Budget & Altitude Insurance Estimator:** https://farout.now/tools/trek-budget-insurance-estimator
 - **Wave Season Q1 2027 Multi-Day Group Availability (35 Routes, 704 Open Jan-Mar 2027 Starts):** [Q1 2027 Multi-Day Index](guides/wave-q1-2027-multiday.md) | [All Open Multi-Day Trips](https://farout.now/blog/multi-day-trips-with-places-left-january-march-2027) | [Torres del Paine W & O](https://farout.now/blog/torres-del-paine-w-trek-groups-with-places-left-2027) | [Kilimanjaro](https://farout.now/blog/kilimanjaro-groups-with-places-left-january-march-2027) | [Serengeti & Gorillas](https://farout.now/blog/serengeti-gorilla-safari-groups-with-places-left-january-march-2027) | [Everest & Annapurna](https://farout.now/blog/everest-base-camp-annapurna-groups-with-places-left-march-2027) | [Lapland Winter](https://farout.now/blog/lapland-winter-expedition-groups-with-places-left-january-march-2027)
 - **Wave Season 2027 Deals & High-Ticket Benchmarks:** https://farout.now/january-deals and https://farout.now/deals
