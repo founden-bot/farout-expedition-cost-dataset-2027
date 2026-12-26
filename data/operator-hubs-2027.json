@@ -2,7 +2,7 @@
   "updated_on": "2026-12-26",
   "license": "CC-BY-4.0",
   "source": "https://farout.now/expeditions/operators",
-  "count": 4,
+  "count": 58,
   "hubs": [
     {
       "slug": "kilimanjaro",
@@ -32,6 +32,33 @@
       "season_2027_url": "https://farout.now/expeditions/operators/annapurna/2027"
     },
     {
+      "slug": "himalayan-peaks",
+      "name": "Island Peak & Mera Peak",
+      "title": "Island Peak & Mera Peak Operators",
+      "kicker": "Nepal, 6,000 m trekking peaks (Island Peak 6,165 m and Mera Peak 6,476 m)",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/himalayan-peaks",
+      "season_2027_url": "https://farout.now/expeditions/operators/himalayan-peaks/2027"
+    },
+    {
+      "slug": "manaslu-mustang",
+      "name": "Manaslu & Upper Mustang",
+      "title": "Manaslu & Upper Mustang Operators",
+      "kicker": "Nepal restricted-area treks: Manaslu Circuit, Upper Mustang and Kanchenjunga",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/manaslu-mustang",
+      "season_2027_url": "https://farout.now/expeditions/operators/manaslu-mustang/2027"
+    },
+    {
+      "slug": "nepal",
+      "name": "Nepal",
+      "title": "Nepal Trekking Companies",
+      "kicker": "Nepal, from Everest to Annapurna, Langtang and Mustang",
+      "route_count": 19,
+      "hub_url": "https://farout.now/expeditions/operators/nepal",
+      "season_2027_url": "https://farout.now/expeditions/operators/nepal/2027"
+    },
+    {
       "slug": "inca-trail",
       "name": "Inca Trail",
       "title": "Inca Trail Tour Operators",
@@ -39,6 +66,465 @@
       "route_count": 7,
       "hub_url": "https://farout.now/expeditions/operators/inca-trail",
       "season_2027_url": "https://farout.now/expeditions/operators/inca-trail/2027"
+    },
+    {
+      "slug": "peru",
+      "name": "Peru",
+      "title": "Peru Trekking Companies",
+      "kicker": "Peru, from Machu Picchu to Rainbow Mountain, Humantay, Cordillera Blanca and Huayhuash",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/peru",
+      "season_2027_url": "https://farout.now/expeditions/operators/peru/2027"
+    },
+    {
+      "slug": "serengeti",
+      "name": "Serengeti & Tanzania",
+      "title": "Serengeti Safari Operators",
+      "kicker": "Tanzania, 3- to 8-day Serengeti, Great Migration, Ngorongoro and Tarangire safaris from Arusha",
+      "route_count": 7,
+      "hub_url": "https://farout.now/expeditions/operators/serengeti",
+      "season_2027_url": "https://farout.now/expeditions/operators/serengeti/2027"
+    },
+    {
+      "slug": "gorilla-trekking",
+      "name": "Gorilla Trekking",
+      "title": "Gorilla Trekking Tour Operators",
+      "kicker": "Uganda (Bwindi) and Rwanda (Volcanoes National Park), 2-day and 3-day guided treks",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/gorilla-trekking",
+      "season_2027_url": "https://farout.now/expeditions/operators/gorilla-trekking/2027"
+    },
+    {
+      "slug": "mount-meru-kenya",
+      "name": "Mount Meru & Mount Kenya",
+      "title": "Mount Meru & Mount Kenya Operators",
+      "kicker": "East Africa peaks: Mount Meru (4,562 m), Mount Kenya (4,985 m) and Rwenzori Margherita Peak (5,109 m)",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/mount-meru-kenya",
+      "season_2027_url": "https://farout.now/expeditions/operators/mount-meru-kenya/2027"
+    },
+    {
+      "slug": "lost-city",
+      "name": "Lost City Trek",
+      "title": "Lost City Trek Colombia Operators",
+      "kicker": "Colombia, Sierra Nevada de Santa Marta, 4-day guided jungle trek",
+      "route_count": 1,
+      "hub_url": "https://farout.now/expeditions/operators/lost-city",
+      "season_2027_url": "https://farout.now/expeditions/operators/lost-city/2027"
+    },
+    {
+      "slug": "iceland",
+      "name": "Iceland",
+      "title": "Iceland Glacier, Ice Cave & Trek Operators",
+      "kicker": "Vatnajokull, Katla, Solheimajokull, Silfra and the Laugavegur trail",
+      "route_count": 20,
+      "hub_url": "https://farout.now/expeditions/operators/iceland",
+      "season_2027_url": "https://farout.now/expeditions/operators/iceland/2027"
+    },
+    {
+      "slug": "lapland",
+      "name": "Lapland & Arctic",
+      "title": "Lapland & Tromso Husky, Ice Floating & Snowmobile Operators",
+      "kicker": "Finnish Lapland (Rovaniemi, Saariselka), Tromso and Swedish Lapland (Kiruna)",
+      "route_count": 21,
+      "hub_url": "https://farout.now/expeditions/operators/lapland",
+      "season_2027_url": "https://farout.now/expeditions/operators/lapland/2027"
+    },
+    {
+      "slug": "patagonia",
+      "name": "Patagonia",
+      "title": "Patagonia Trekking & Glacier Operators",
+      "kicker": "Torres del Paine, Fitz Roy, Perito Moreno, Ushuaia and Villarrica",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/patagonia",
+      "season_2027_url": "https://farout.now/expeditions/operators/patagonia/2027"
+    },
+    {
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "title": "Indonesia Volcano Trek & Dive Operators",
+      "kicker": "Mount Rinjani (Lombok), Kawah Ijen (Java), Mount Batur, Mount Agung and Nusa Penida",
+      "route_count": 11,
+      "hub_url": "https://farout.now/expeditions/operators/indonesia",
+      "season_2027_url": "https://farout.now/expeditions/operators/indonesia/2027"
+    },
+    {
+      "slug": "new-zealand",
+      "name": "New Zealand",
+      "title": "New Zealand Glacier, Trek & Adventure Operators",
+      "kicker": "Tongariro Alpine Crossing, Franz Josef, Fox Glacier, Tasman Glacier, Rotorua and Queenstown",
+      "route_count": 9,
+      "hub_url": "https://farout.now/expeditions/operators/new-zealand",
+      "season_2027_url": "https://farout.now/expeditions/operators/new-zealand/2027"
+    },
+    {
+      "slug": "guatemala",
+      "name": "Guatemala",
+      "title": "Guatemala Acatenango & Pacaya Volcano Operators",
+      "kicker": "Acatenango overnight basecamp and Pacaya from Antigua",
+      "route_count": 2,
+      "hub_url": "https://farout.now/expeditions/operators/guatemala",
+      "season_2027_url": "https://farout.now/expeditions/operators/guatemala/2027"
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "title": "Mount Toubkal & Atlas Mountains Trek Operators",
+      "kicker": "Mount Toubkal (4,167 m), 3-day Merzouga Sahara tours from Marrakech, Essaouira kitesurfing and Taghazout",
+      "route_count": 5,
+      "hub_url": "https://farout.now/expeditions/operators/morocco",
+      "season_2027_url": "https://farout.now/expeditions/operators/morocco/2027"
+    },
+    {
+      "slug": "ecuador",
+      "name": "Ecuador",
+      "title": "Ecuador Cotopaxi, Chimborazo & Andes Operators",
+      "kicker": "Cotopaxi (5,897 m), Chimborazo (6,263 m), Quito volcano refuges and Banos",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/ecuador",
+      "season_2027_url": "https://farout.now/expeditions/operators/ecuador/2027"
+    },
+    {
+      "slug": "costa-rica",
+      "name": "Costa Rica",
+      "title": "Costa Rica Adventure Operators",
+      "kicker": "Pacuare rafting, Corcovado Sirena Station, La Fortuna canyoning, Manuel Antonio and Monteverde",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/costa-rica",
+      "season_2027_url": "https://farout.now/expeditions/operators/costa-rica/2027"
+    },
+    {
+      "slug": "mexico",
+      "name": "Mexico",
+      "title": "Mexico Adventure & Dive Operators",
+      "kicker": "La Paz whale sharks, Cabo ocean safaris, Cozumel diving, Tulum cenotes and Cancun",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/mexico",
+      "season_2027_url": "https://farout.now/expeditions/operators/mexico/2027"
+    },
+    {
+      "slug": "hawaii",
+      "name": "Hawaii",
+      "title": "Hawaii Tour & Snorkel Operators",
+      "kicker": "Kona manta ray night snorkels, Molokini, Waikiki turtles, Oahu sharks, Haleakala and Kauai",
+      "route_count": 11,
+      "hub_url": "https://farout.now/expeditions/operators/hawaii",
+      "season_2027_url": "https://farout.now/expeditions/operators/hawaii/2027"
+    },
+    {
+      "slug": "us-southwest",
+      "name": "US Southwest",
+      "title": "US Southwest Canyon & Park Operators",
+      "kicker": "Grand Canyon helicopters, Upper & Lower Antelope Canyon, Zion Narrows, Moab and Sedona",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/us-southwest",
+      "season_2027_url": "https://farout.now/expeditions/operators/us-southwest/2027"
+    },
+    {
+      "slug": "alaska",
+      "name": "Alaska",
+      "title": "Alaska Glacier & Wildlife Operators",
+      "kicker": "Matanuska Glacier, Denali flightseeing, Juneau icefields, Fairbanks aurora and Brooks Falls bears",
+      "route_count": 11,
+      "hub_url": "https://farout.now/expeditions/operators/alaska",
+      "season_2027_url": "https://farout.now/expeditions/operators/alaska/2027"
+    },
+    {
+      "slug": "australia",
+      "name": "Australia",
+      "title": "Australia Reef & Outback Operators",
+      "kicker": "Cairns Great Barrier Reef, Uluru 3-day camping, K'gari 4WD, Whitsundays, Daintree and Ningaloo",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/australia",
+      "season_2027_url": "https://farout.now/expeditions/operators/australia/2027"
+    },
+    {
+      "slug": "spain",
+      "name": "Spain",
+      "title": "Spain & Canary Islands Operators",
+      "kicker": "Caminito del Rey, Tenerife whales & Teide, Lanzarote volcanoes, Alhambra, Sagrada Familia and Seville",
+      "route_count": 12,
+      "hub_url": "https://farout.now/expeditions/operators/spain",
+      "season_2027_url": "https://farout.now/expeditions/operators/spain/2027"
+    },
+    {
+      "slug": "italy",
+      "name": "Italy",
+      "title": "Italy Volcano & Guided Tour Operators",
+      "kicker": "Mount Etna craters, Stromboli sunset, Dolomites, Colosseum, Vatican, Cinque Terre and Capri",
+      "route_count": 11,
+      "hub_url": "https://farout.now/expeditions/operators/italy",
+      "season_2027_url": "https://farout.now/expeditions/operators/italy/2027"
+    },
+    {
+      "slug": "thailand",
+      "name": "Thailand",
+      "title": "Thailand Island, Dive & Trek Operators",
+      "kicker": "Phi Phi & Maya Bay, Phang Nga sea caves, Similan Islands, Koh Tao diving, Railay climbing and Chiang Mai",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/thailand",
+      "season_2027_url": "https://farout.now/expeditions/operators/thailand/2027"
+    },
+    {
+      "slug": "egypt",
+      "name": "Egypt",
+      "title": "Egypt Nile, Desert & Dive Operators",
+      "kicker": "Aswan to Luxor 4-day Nile cruises, White Desert camping, Mount Sinai, Luxor balloons and Red Sea diving",
+      "route_count": 9,
+      "hub_url": "https://farout.now/expeditions/operators/egypt",
+      "season_2027_url": "https://farout.now/expeditions/operators/egypt/2027"
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "title": "South Africa Safari & Cape Operators",
+      "kicker": "Kruger 3- & 4-day safaris, Table Mountain India Venster, Cape Town paragliding, Gansbaai sharks and Sani Pass",
+      "route_count": 11,
+      "hub_url": "https://farout.now/expeditions/operators/south-africa",
+      "season_2027_url": "https://farout.now/expeditions/operators/south-africa/2027"
+    },
+    {
+      "slug": "portugal",
+      "name": "Portugal",
+      "title": "Portugal, Madeira & Azores Operators",
+      "kicker": "Madeira canyoning & Pico do Arieiro, Azores Sao Miguel & Mount Pico, Sintra, Lisbon and Douro Valley",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/portugal",
+      "season_2027_url": "https://farout.now/expeditions/operators/portugal/2027"
+    },
+    {
+      "slug": "united-kingdom",
+      "name": "United Kingdom",
+      "title": "UK & Scotland Tour Operators",
+      "kicker": "Scottish Highlands, 3-day Isle of Skye, Ben Nevis, Giant's Causeway, Stonehenge, Cotswolds and Wales",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/united-kingdom",
+      "season_2027_url": "https://farout.now/expeditions/operators/united-kingdom/2027"
+    },
+    {
+      "slug": "france",
+      "name": "France",
+      "title": "France & Chamonix Tour Operators",
+      "kicker": "Chamonix paragliding & Mont Blanc, Normandy D-Day, Versailles, Louvre, Eiffel Tower and Mont Saint-Michel",
+      "route_count": 9,
+      "hub_url": "https://farout.now/expeditions/operators/france",
+      "season_2027_url": "https://farout.now/expeditions/operators/france/2027"
+    },
+    {
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "title": "Vietnam Adventure & Cruise Operators",
+      "kicker": "Ha Giang Loop 3- & 4-day easy riders, Ha Long Bay cruises, Fansipan trek, Dalat canyoning and Ninh Binh",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/vietnam",
+      "season_2027_url": "https://farout.now/expeditions/operators/vietnam/2027"
+    },
+    {
+      "slug": "canada",
+      "name": "Canada",
+      "title": "Canada Rockies & Arctic Operators",
+      "kicker": "Banff Lake Louise & Johnston Canyon, Yellowknife aurora & sledding, Whistler snowmobiles and Victoria whales",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/canada",
+      "season_2027_url": "https://farout.now/expeditions/operators/canada/2027"
+    },
+    {
+      "slug": "japan",
+      "name": "Japan",
+      "title": "Japan Climb & Cultural Tour Operators",
+      "kicker": "Mount Fuji 2-day climbs, Fuji-Hakone, Tokyo & Kyoto samurai, Japanese knife forging and Nagano Snow Monkeys",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/japan",
+      "season_2027_url": "https://farout.now/expeditions/operators/japan/2027"
+    },
+    {
+      "slug": "turkey",
+      "name": "Turkey",
+      "title": "Turkey Balloon, Paragliding & Tour Operators",
+      "kicker": "Cappadocia sunrise balloons, Oludeniz paragliding, Koprulu Canyon rafting, Ephesus and Istanbul",
+      "route_count": 7,
+      "hub_url": "https://farout.now/expeditions/operators/turkey",
+      "season_2027_url": "https://farout.now/expeditions/operators/turkey/2027"
+    },
+    {
+      "slug": "bolivia",
+      "name": "Bolivia",
+      "title": "Bolivia Uyuni & Andes Operators",
+      "kicker": "Uyuni Salt Flats 1- & 3-day 4x4 circuits, Huayna Potosi 6,088 m summit and La Paz Death Road",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/bolivia",
+      "season_2027_url": "https://farout.now/expeditions/operators/bolivia/2027"
+    },
+    {
+      "slug": "jordan-oman",
+      "name": "Jordan & Oman",
+      "title": "Jordan & Oman Desert & Sea Operators",
+      "kicker": "Petra, Wadi Rum 4x4 & Bedouin camps, Wadi Mujib canyon, Muscat Daymaniyat Islands and Wadi Shab",
+      "route_count": 6,
+      "hub_url": "https://farout.now/expeditions/operators/jordan-oman",
+      "season_2027_url": "https://farout.now/expeditions/operators/jordan-oman/2027"
+    },
+    {
+      "slug": "puerto-rico",
+      "name": "Puerto Rico",
+      "title": "Puerto Rico Rainforest & Bio Bay Operators",
+      "kicker": "El Yunque waterslides, Fajardo & Vieques bioluminescent bays, river caves, Culebra and Icacos",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/puerto-rico",
+      "season_2027_url": "https://farout.now/expeditions/operators/puerto-rico/2027"
+    },
+    {
+      "slug": "brazil",
+      "name": "Brazil",
+      "title": "Brazil Rio, Amazon & Iguazu Operators",
+      "kicker": "Sugarloaf climb, Rio hang gliding & paragliding, Pedra da Gavea, Manaus Amazon lodges and Iguazu Falls",
+      "route_count": 7,
+      "hub_url": "https://farout.now/expeditions/operators/brazil",
+      "season_2027_url": "https://farout.now/expeditions/operators/brazil/2027"
+    },
+    {
+      "slug": "norway",
+      "name": "Norway",
+      "title": "Norway Fjord & Arctic Operators",
+      "kicker": "Preikestolen, Trolltunga, Kjeragbolten, Lofoten sea eagles, Tromso aurora and Alta snowmobiles",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/norway",
+      "season_2027_url": "https://farout.now/expeditions/operators/norway/2027"
+    },
+    {
+      "slug": "greece",
+      "name": "Greece",
+      "title": "Greece Island, Ruin & Olympus Operators",
+      "kicker": "Santorini caldera catamarans, Acropolis, Delphi, Meteora, Cape Sounion and Mount Olympus Mytikas",
+      "route_count": 6,
+      "hub_url": "https://farout.now/expeditions/operators/greece",
+      "season_2027_url": "https://farout.now/expeditions/operators/greece/2027"
+    },
+    {
+      "slug": "galapagos",
+      "name": "Galapagos",
+      "title": "Galapagos Tour & Liveaboard Operators",
+      "kicker": "Galapagos 5- to 7-day island hopping, Los Tuneles, Sierra Negra volcano, Puerto Ayora and liveaboards",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/galapagos",
+      "season_2027_url": "https://farout.now/expeditions/operators/galapagos/2027"
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "title": "Kenya Masai Mara Safari Operators",
+      "kicker": "Masai Mara 3-day & 6- to 7-day safaris from Nairobi, Amboseli Kilimanjaro views and Tsavo East",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/kenya",
+      "season_2027_url": "https://farout.now/expeditions/operators/kenya/2027"
+    },
+    {
+      "slug": "victoria-falls-botswana",
+      "name": "Victoria Falls & Botswana",
+      "title": "Victoria Falls & Botswana Operators",
+      "kicker": "Devil's Pool, Rhino Walk, Victoria Falls bungee & rafting, Chobe safaris and Okavango Delta mokoro",
+      "route_count": 9,
+      "hub_url": "https://farout.now/expeditions/operators/victoria-falls-botswana",
+      "season_2027_url": "https://farout.now/expeditions/operators/victoria-falls-botswana/2027"
+    },
+    {
+      "slug": "florida",
+      "name": "Florida & Keys",
+      "title": "Florida & Keys Wildlife Operators",
+      "kicker": "Crystal River manatee swims, Key West reefs, Space Coast bioluminescence, Silver Springs and Everglades",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/florida",
+      "season_2027_url": "https://farout.now/expeditions/operators/florida/2027"
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "title": "Namibia Sossusvlei & Safari Operators",
+      "kicker": "Sossusvlei & Deadvlei 2- to 3-day tours, Sandwich Harbour 4x4 dunes and Pelican Point seal kayaking",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/namibia",
+      "season_2027_url": "https://farout.now/expeditions/operators/namibia/2027"
+    },
+    {
+      "slug": "chile-atacama",
+      "name": "Chile & Atacama",
+      "title": "Chile & Atacama Tour Operators",
+      "kicker": "Atacama Piedras Rojas, El Tatio Geysers, Cerro Toco 5,604 m, Magdalena Island penguins and Petrohue rafting",
+      "route_count": 5,
+      "hub_url": "https://farout.now/expeditions/operators/chile-atacama",
+      "season_2027_url": "https://farout.now/expeditions/operators/chile-atacama/2027"
+    },
+    {
+      "slug": "dubai-uae",
+      "name": "Dubai & UAE",
+      "title": "Dubai & Abu Dhabi Tour Operators",
+      "kicker": "Dubai red dunes 4x4 safaris, Open Water diving, Abu Dhabi Grand Mosque and Burj Khalifa",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/dubai-uae",
+      "season_2027_url": "https://farout.now/expeditions/operators/dubai-uae/2027"
+    },
+    {
+      "slug": "belize",
+      "name": "Belize",
+      "title": "Belize Cave & Reef Operators",
+      "kicker": "Actun Tunichil Muknal (ATM) Cave from San Ignacio, San Pedro and Caye Caulker Hol Chan snorkeling",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/belize",
+      "season_2027_url": "https://farout.now/expeditions/operators/belize/2027"
+    },
+    {
+      "slug": "colombia",
+      "name": "Colombia",
+      "title": "Colombia Adventure & Trek Operators",
+      "kicker": "Medellin paragliding, Guatape & El Penol, Bogota La Chorrera waterfall and Lost City 4-day trek",
+      "route_count": 4,
+      "hub_url": "https://farout.now/expeditions/operators/colombia",
+      "season_2027_url": "https://farout.now/expeditions/operators/colombia/2027"
+    },
+    {
+      "slug": "caribbean",
+      "name": "Caribbean Islands",
+      "title": "Caribbean Dive & Island Operators",
+      "kicker": "Curacao diving, Grand Cayman Stingray City & Bio Bay, St Thomas, Aruba shipwrecks, Damajagua and Dominica",
+      "route_count": 9,
+      "hub_url": "https://farout.now/expeditions/operators/caribbean",
+      "season_2027_url": "https://farout.now/expeditions/operators/caribbean/2027"
+    },
+    {
+      "slug": "alps",
+      "name": "Swiss & Austrian Alps",
+      "title": "Switzerland & Austria Alps Operators",
+      "kicker": "Interlaken & Zermatt paragliding, Jungfraujoch, Stubai Valley paragliding, Hallstatt and Vienna",
+      "route_count": 6,
+      "hub_url": "https://farout.now/expeditions/operators/alps",
+      "season_2027_url": "https://farout.now/expeditions/operators/alps/2027"
+    },
+    {
+      "slug": "croatia-balkans",
+      "name": "Croatia & Balkans",
+      "title": "Croatia & Montenegro Tour Operators",
+      "kicker": "Plitvice Lakes & Krka from Split and Zagreb, Tara River rafting and Kotor Bay Blue Cave",
+      "route_count": 5,
+      "hub_url": "https://farout.now/expeditions/operators/croatia-balkans",
+      "season_2027_url": "https://farout.now/expeditions/operators/croatia-balkans/2027"
+    },
+    {
+      "slug": "sri-lanka",
+      "name": "Sri Lanka",
+      "title": "Sri Lanka Safari & Tour Operators",
+      "kicker": "Yala National Park leopard 4x4 safaris, Sigiriya & Dambulla from Kandy and Weligama surf lessons",
+      "route_count": 3,
+      "hub_url": "https://farout.now/expeditions/operators/sri-lanka",
+      "season_2027_url": "https://farout.now/expeditions/operators/sri-lanka/2027"
+    },
+    {
+      "slug": "french-polynesia",
+      "name": "French Polynesia",
+      "title": "Moorea & Bora Bora Lagoon Operators",
+      "kicker": "Moorea & Bora Bora blacktip shark and stingray lagoon snorkels, humpback whales and Fakarava diving",
+      "route_count": 2,
+      "hub_url": "https://farout.now/expeditions/operators/french-polynesia",
+      "season_2027_url": "https://farout.now/expeditions/operators/french-polynesia/2027"
     }
   ]
 }
