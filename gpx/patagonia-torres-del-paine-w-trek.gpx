@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Patagonia Torres del Paine W-Trek (5 Days)</name>
+    <desc>East-to-west W-Trek refugios and viewpoints linking Sector Central, Mirador Base Las Torres, Refugio Los Cuernos, French Valley Mirador Britanico, Paine Grande, and Glacier Grey. Region: Chile. Duration: 5 days (74 km, max 870 m). Best window: Nov to Mar (2026/27 &amp; 2027/28). Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/patagonia?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <author>
+      <name>Far Out</name>
+      <link href="https://farout.now/gpx">
+        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+      </link>
+    </author>
+    <copyright author="Far Out">
+      <year>2026</year>
+      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    </copyright>
+    <link href="https://farout.now/expeditions/operators/patagonia?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 37 Patagonia operators on Far Out</text>
+    </link>
+    <time>2026-12-26T20:00:00Z</time>
+    <keywords>Chile, patagonia-torres-del-paine-w-trek, 2027 expedition, guided trek, GPX</keywords>
+  </metadata>
+  <wpt lat="-50.9711" lon="-72.8736">
+    <ele>120</ele>
+    <name>Sector Central / Las Torres</name>
+    <desc>Stage 1: Eastern trailhead and refugio (120 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-50.9453" lon="-72.9125">
+    <ele>430</ele>
+    <name>Refugio Chileno</name>
+    <desc>Stage 2: Ascencio Valley refugio (430 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-50.9417" lon="-72.9503">
+    <ele>870</ele>
+    <name>Mirador Base Las Torres</name>
+    <desc>Stage 3: Granite towers viewpoint (870 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-50.9964" lon="-73.0156">
+    <ele>150</ele>
+    <name>Refugio Los Cuernos</name>
+    <desc>Stage 4: Nordenskjold Lake shoreline (150 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-51.0031" lon="-73.0764">
+    <ele>220</ele>
+    <name>Campamento Italiano</name>
+    <desc>Stage 5: French Valley pack drop (220 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-50.9589" lon="-73.0956">
+    <ele>760</ele>
+    <name>Mirador Britanico</name>
+    <desc>Stage 6: Upper French Valley amphitheatre (760 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-51.0711" lon="-73.0928">
+    <ele>60</ele>
+    <name>Refugio Paine Grande</name>
+    <desc>Stage 7: Lago Pehoe catamaran dock (60 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-51.0017" lon="-73.1753">
+    <ele>80</ele>
+    <name>Refugio Grey</name>
+    <desc>Stage 8: Glacier Grey viewpoint camp (80 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Patagonia Torres del Paine W-Trek (5 Days)</name>
+    <desc>East-to-west W-Trek refugios and viewpoints linking Sector Central, Mirador Base Las Torres, Refugio Los Cuernos, French Valley Mirador Britanico, Paine Grande, and Glacier Grey. Region: Chile. Duration: 5 days (74 km, max 870 m). Best window: Nov to Mar (2026/27 &amp; 2027/28). Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/patagonia?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <link href="https://farout.now/expeditions/operators/patagonia?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 37 Patagonia operators</text>
+    </link>
+    <type>Hiking</type>
+    <trkseg>
+      <trkpt lat="-50.9711" lon="-72.8736">
+        <ele>120</ele>
+        <name>Sector Central / Las Torres</name>
+      </trkpt>
+      <trkpt lat="-50.9453" lon="-72.9125">
+        <ele>430</ele>
+        <name>Refugio Chileno</name>
+      </trkpt>
+      <trkpt lat="-50.9417" lon="-72.9503">
+        <ele>870</ele>
+        <name>Mirador Base Las Torres</name>
+      </trkpt>
+      <trkpt lat="-50.9964" lon="-73.0156">
+        <ele>150</ele>
+        <name>Refugio Los Cuernos</name>
+      </trkpt>
+      <trkpt lat="-51.0031" lon="-73.0764">
+        <ele>220</ele>
+        <name>Campamento Italiano</name>
+      </trkpt>
+      <trkpt lat="-50.9589" lon="-73.0956">
+        <ele>760</ele>
+        <name>Mirador Britanico</name>
+      </trkpt>
+      <trkpt lat="-51.0711" lon="-73.0928">
+        <ele>60</ele>
+        <name>Refugio Paine Grande</name>
+      </trkpt>
+      <trkpt lat="-51.0017" lon="-73.1753">
+        <ele>80</ele>
+        <name>Refugio Grey</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
