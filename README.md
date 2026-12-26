@@ -1,5 +1,13 @@
 # Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
 
+## European Wave Season 2027 Editions (DE, NL, FR, ES)
+Native-language 2027 multi-day expedition, winter-sun, TourRadar guaranteed-departure, and DiscoverCars self-drive pricing hubs (checked 26 Dec 2026):
+- **Deutsch (DE/AT/CH):** [Abenteuerreisen & Winter-Sonne 2027](https://farout.now/de/expeditionen/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-de) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-de.html)
+- **Nederlands (NL/BE):** [Avontuurlijke Reizen & Winterzon 2027](https://farout.now/nl/expedities/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-nl) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-nl.html)
+- **Français (FR/CH/BE):** [Expéditions 2027 & Soleil d'Hiver](https://farout.now/fr/expeditions/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-fr) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-fr.html)
+- **Español (ES/LATAM):** [Expediciones 2027 y Sol de Invierno](https://farout.now/es/expediciones/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-es) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-es.html)
+
+
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648953.svg)](https://doi.org/10.5281/zenodo.25648953) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v2](https://doi.org/10.6084/m9.figshare.35306656.v2)
 
 
