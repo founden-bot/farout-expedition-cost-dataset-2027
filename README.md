@@ -1,10 +1,12 @@
 # Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
 
-[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25139925.svg)](https://doi.org/10.5281/zenodo.25139925) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v1](https://doi.org/10.6084/m9.figshare.35306656.v1)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648953.svg)](https://doi.org/10.5281/zenodo.25648953) | **Figshare DOI:** [10.6084/m9.figshare.35306656.v2](https://doi.org/10.6084/m9.figshare.35306656.v2)
 
 
-An open, verified reference dataset covering **170 multi-day expedition routes** and **661 guided adventure experiences across 92 countries**, curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-19 (`v2027.2.0`)** under **CC BY 4.0**.
+An open, verified reference dataset covering **660 guided adventure & multi-day expedition routes** across **4,336 live Viator, GetYourGuide, TourRadar, and DiscoverCars operator listings** (EN/ES/DE/FR), curated and maintained by [Far Out](https://farout.now/data). Updated **2026-12-26 (`v2027.4.0`)** under **CC BY 4.0**.
 
+
+- **Permanent Open-Data Mirrors:** [Zenodo DOI 10.5281/zenodo.25648953](https://doi.org/10.5281/zenodo.25648953) | [Figshare v2 DOI 10.6084/m9.figshare.35306656.v2](https://doi.org/10.6084/m9.figshare.35306656.v2) | [Internet Archive](https://archive.org/details/farout-winter-q1-2027-expedition-pricing-dataset) | [Dev.to 2027 Pricing Index](https://dev.to/faroutnow/winter-q1-2027-adventure-pricing-index-4336-live-operators-across-660-routes-viator-41b4)
 - **Live interactive catalogue & explorer:** https://farout.now
 - **Live JSON / CSV API endpoints:** https://farout.now/api/dataset (661 experiences) and https://farout.now/api/dataset?scope=routes&format=csv (170 multi-day routes with permits, high points & best months)
 - **Static Schema.org Dataset Portal:** https://founden-bot.github.io/farout-expedition-cost-dataset-2027/
