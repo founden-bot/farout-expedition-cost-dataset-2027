@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Kilimanjaro Lemosho Route (8 Days)</name>
+    <desc>Full 8-day Lemosho western approach across the Shira Plateau, Lava Tower acclimatization high point, Barranco Wall, Barafu high camp, Uhuru Peak, and Mweka descent. Region: Tanzania. Duration: 8 days (66 km, max 5895 m). Best window: Jan to Mar and Jun to Oct 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/kilimanjaro?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <author>
+      <name>Far Out</name>
+      <link href="https://farout.now/gpx">
+        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+      </link>
+    </author>
+    <copyright author="Far Out">
+      <year>2026</year>
+      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    </copyright>
+    <link href="https://farout.now/expeditions/operators/kilimanjaro?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 101 Kilimanjaro operators on Far Out</text>
+    </link>
+    <time>2026-12-26T20:00:00Z</time>
+    <keywords>Tanzania, kilimanjaro-lemosho-8-day, 2027 expedition, guided trek, GPX</keywords>
+  </metadata>
+  <wpt lat="-3.0056" lon="37.1436">
+    <ele>2100</ele>
+    <name>Londorossi Gate</name>
+    <desc>Stage 1: KINAPA registration and permit check (2100 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0128" lon="37.1764">
+    <ele>2385</ele>
+    <name>Lemosho Glades Trailhead</name>
+    <desc>Stage 2: Rainforest start point (2385 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0358" lon="37.2111">
+    <ele>2785</ele>
+    <name>Mti Mkubwa Camp</name>
+    <desc>Stage 3: Night 1 forest camp (2785 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0365" lon="37.2625">
+    <ele>3505</ele>
+    <name>Shira 1 Camp</name>
+    <desc>Stage 4: Night 2 Shira Plateau (3505 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0419" lon="37.2917">
+    <ele>3850</ele>
+    <name>Shira 2 Camp</name>
+    <desc>Stage 5: Night 3 moorland camp (3850 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0631" lon="37.3197">
+    <ele>4630</ele>
+    <name>Lava Tower</name>
+    <desc>Stage 6: Day 4 acclimatization high point (4630 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0811" lon="37.3186">
+    <ele>3960</ele>
+    <name>Barranco Camp</name>
+    <desc>Stage 7: Night 4 below Barranco Wall (3960 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0958" lon="37.3389">
+    <ele>3995</ele>
+    <name>Karanga Camp</name>
+    <desc>Stage 8: Night 5 valley camp (3995 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0953" lon="37.3594">
+    <ele>4673</ele>
+    <name>Barafu Camp</name>
+    <desc>Stage 9: Night 6 summit base camp (4673 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0764" lon="37.3586">
+    <ele>5756</ele>
+    <name>Stella Point</name>
+    <desc>Stage 10: Crater rim (5756 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.0758" lon="37.3533">
+    <ele>5895</ele>
+    <name>Uhuru Peak</name>
+    <desc>Stage 11: Summit of Kilimanjaro (5895 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.1325" lon="37.3458">
+    <ele>3100</ele>
+    <name>Mweka Camp</name>
+    <desc>Stage 12: Night 7 descent camp (3100 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="-3.1897" lon="37.3456">
+    <ele>1640</ele>
+    <name>Mweka Gate</name>
+    <desc>Stage 13: Finish and certificate sign-out (1640 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Kilimanjaro Lemosho Route (8 Days)</name>
+    <desc>Full 8-day Lemosho western approach across the Shira Plateau, Lava Tower acclimatization high point, Barranco Wall, Barafu high camp, Uhuru Peak, and Mweka descent. Region: Tanzania. Duration: 8 days (66 km, max 5895 m). Best window: Jan to Mar and Jun to Oct 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/kilimanjaro?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <link href="https://farout.now/expeditions/operators/kilimanjaro?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 101 Kilimanjaro operators</text>
+    </link>
+    <type>Hiking</type>
+    <trkseg>
+      <trkpt lat="-3.0056" lon="37.1436">
+        <ele>2100</ele>
+        <name>Londorossi Gate</name>
+      </trkpt>
+      <trkpt lat="-3.0128" lon="37.1764">
+        <ele>2385</ele>
+        <name>Lemosho Glades Trailhead</name>
+      </trkpt>
+      <trkpt lat="-3.0358" lon="37.2111">
+        <ele>2785</ele>
+        <name>Mti Mkubwa Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0365" lon="37.2625">
+        <ele>3505</ele>
+        <name>Shira 1 Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0419" lon="37.2917">
+        <ele>3850</ele>
+        <name>Shira 2 Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0631" lon="37.3197">
+        <ele>4630</ele>
+        <name>Lava Tower</name>
+      </trkpt>
+      <trkpt lat="-3.0811" lon="37.3186">
+        <ele>3960</ele>
+        <name>Barranco Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0958" lon="37.3389">
+        <ele>3995</ele>
+        <name>Karanga Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0953" lon="37.3594">
+        <ele>4673</ele>
+        <name>Barafu Camp</name>
+      </trkpt>
+      <trkpt lat="-3.0764" lon="37.3586">
+        <ele>5756</ele>
+        <name>Stella Point</name>
+      </trkpt>
+      <trkpt lat="-3.0758" lon="37.3533">
+        <ele>5895</ele>
+        <name>Uhuru Peak</name>
+      </trkpt>
+      <trkpt lat="-3.1325" lon="37.3458">
+        <ele>3100</ele>
+        <name>Mweka Camp</name>
+      </trkpt>
+      <trkpt lat="-3.1897" lon="37.3456">
+        <ele>1640</ele>
+        <name>Mweka Gate</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
