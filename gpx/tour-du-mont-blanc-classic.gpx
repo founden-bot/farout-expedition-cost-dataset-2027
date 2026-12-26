@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Tour du Mont Blanc Circuit (10 to 11 Days)</name>
+    <desc>Classic counter-clockwise Mont Blanc massif loop across France, Italy, and Switzerland covering Les Houches, Col du Bonhomme, Col de la Seigne, Courmayeur, Rifugio Bonatti, Grand Col Ferret, Champex-Lac, and Lac Blanc. Region: France, Italy, Switzerland. Duration: 10 to 11 days (170 km, max 2537 m). Best window: Mid-Jun to mid-Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/routes/tour-du-mont-blanc-guided-vs-self-guided?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <author>
+      <name>Far Out</name>
+      <link href="https://farout.now/gpx">
+        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+      </link>
+    </author>
+    <copyright author="Far Out">
+      <year>2026</year>
+      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    </copyright>
+    <link href="https://farout.now/routes/tour-du-mont-blanc-guided-vs-self-guided?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>TMB 2027 guided vs self-guided on Far Out</text>
+    </link>
+    <time>2026-12-26T20:00:00Z</time>
+    <keywords>France, Italy, Switzerland, tour-du-mont-blanc-classic, 2027 expedition, guided trek, GPX</keywords>
+  </metadata>
+  <wpt lat="45.8903" lon="6.7983">
+    <ele>1008</ele>
+    <name>Les Houches</name>
+    <desc>Stage 1: Traditional start arch (1008 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.8219" lon="6.7278">
+    <ele>1164</ele>
+    <name>Les Contamines-Montjoie</name>
+    <desc>Stage 2: Stage 1 valley town (1164 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.7367" lon="6.7069">
+    <ele>2329</ele>
+    <name>Col du Bonhomme</name>
+    <desc>Stage 3: High pass into Savoie (2329 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.6967" lon="6.7347">
+    <ele>1549</ele>
+    <name>Les Chapieux</name>
+    <desc>Stage 4: Stage 2 hamlet (1549 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.7492" lon="6.8031">
+    <ele>2516</ele>
+    <name>Col de la Seigne</name>
+    <desc>Stage 5: France-Italy border pass (2516 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.7969" lon="6.9689">
+    <ele>1224</ele>
+    <name>Courmayeur</name>
+    <desc>Stage 6: Italian rest town (1224 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.8475" lon="7.0339">
+    <ele>2025</ele>
+    <name>Rifugio Bonatti</name>
+    <desc>Stage 7: Val Ferret balcony hut (2025 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.8878" lon="7.0769">
+    <ele>2537</ele>
+    <name>Grand Col Ferret</name>
+    <desc>Stage 8: Italy-Switzerland high pass (2537 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.9333" lon="7.0989">
+    <ele>1600</ele>
+    <name>La Fouly</name>
+    <desc>Stage 9: Swiss Val Ferret village (1600 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.0289" lon="7.1169">
+    <ele>1466</ele>
+    <name>Champex-Lac</name>
+    <desc>Stage 10: Alpine lake stop (1466 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.0581" lon="7.0017">
+    <ele>1527</ele>
+    <name>Col de la Forclaz</name>
+    <desc>Stage 11: Pass above Trient (1527 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.0267" lon="6.9700">
+    <ele>2191</ele>
+    <name>Col de Balme</name>
+    <desc>Stage 12: Switzerland-France border (2191 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.9806" lon="6.8919">
+    <ele>2352</ele>
+    <name>Lac Blanc</name>
+    <desc>Stage 13: Aiguilles Rouges panoramic lake (2352 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="45.9237" lon="6.8694">
+    <ele>1035</ele>
+    <name>Chamonix</name>
+    <desc>Stage 14: Circuit finish (1035 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Tour du Mont Blanc Circuit (10 to 11 Days)</name>
+    <desc>Classic counter-clockwise Mont Blanc massif loop across France, Italy, and Switzerland covering Les Houches, Col du Bonhomme, Col de la Seigne, Courmayeur, Rifugio Bonatti, Grand Col Ferret, Champex-Lac, and Lac Blanc. Region: France, Italy, Switzerland. Duration: 10 to 11 days (170 km, max 2537 m). Best window: Mid-Jun to mid-Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/routes/tour-du-mont-blanc-guided-vs-self-guided?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <link href="https://farout.now/routes/tour-du-mont-blanc-guided-vs-self-guided?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>TMB 2027 guided vs self-guided</text>
+    </link>
+    <type>Hiking</type>
+    <trkseg>
+      <trkpt lat="45.8903" lon="6.7983">
+        <ele>1008</ele>
+        <name>Les Houches</name>
+      </trkpt>
+      <trkpt lat="45.8219" lon="6.7278">
+        <ele>1164</ele>
+        <name>Les Contamines-Montjoie</name>
+      </trkpt>
+      <trkpt lat="45.7367" lon="6.7069">
+        <ele>2329</ele>
+        <name>Col du Bonhomme</name>
+      </trkpt>
+      <trkpt lat="45.6967" lon="6.7347">
+        <ele>1549</ele>
+        <name>Les Chapieux</name>
+      </trkpt>
+      <trkpt lat="45.7492" lon="6.8031">
+        <ele>2516</ele>
+        <name>Col de la Seigne</name>
+      </trkpt>
+      <trkpt lat="45.7969" lon="6.9689">
+        <ele>1224</ele>
+        <name>Courmayeur</name>
+      </trkpt>
+      <trkpt lat="45.8475" lon="7.0339">
+        <ele>2025</ele>
+        <name>Rifugio Bonatti</name>
+      </trkpt>
+      <trkpt lat="45.8878" lon="7.0769">
+        <ele>2537</ele>
+        <name>Grand Col Ferret</name>
+      </trkpt>
+      <trkpt lat="45.9333" lon="7.0989">
+        <ele>1600</ele>
+        <name>La Fouly</name>
+      </trkpt>
+      <trkpt lat="46.0289" lon="7.1169">
+        <ele>1466</ele>
+        <name>Champex-Lac</name>
+      </trkpt>
+      <trkpt lat="46.0581" lon="7.0017">
+        <ele>1527</ele>
+        <name>Col de la Forclaz</name>
+      </trkpt>
+      <trkpt lat="46.0267" lon="6.9700">
+        <ele>2191</ele>
+        <name>Col de Balme</name>
+      </trkpt>
+      <trkpt lat="45.9806" lon="6.8919">
+        <ele>2352</ele>
+        <name>Lac Blanc</name>
+      </trkpt>
+      <trkpt lat="45.9237" lon="6.8694">
+        <ele>1035</ele>
+        <name>Chamonix</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
