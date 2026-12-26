@@ -1,0 +1,44 @@
+{
+  "updated_on": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "source": "https://farout.now/expeditions/operators",
+  "count": 4,
+  "hubs": [
+    {
+      "slug": "kilimanjaro",
+      "name": "Kilimanjaro",
+      "title": "Kilimanjaro Tour Operators",
+      "kicker": "Tanzania, every route on the mountain",
+      "route_count": 10,
+      "hub_url": "https://farout.now/expeditions/operators/kilimanjaro",
+      "season_2027_url": "https://farout.now/expeditions/operators/kilimanjaro/2027"
+    },
+    {
+      "slug": "everest-base-camp",
+      "name": "Everest Base Camp",
+      "title": "Everest Base Camp Trek Companies",
+      "kicker": "Nepal, the Khumbu",
+      "route_count": 8,
+      "hub_url": "https://farout.now/expeditions/operators/everest-base-camp",
+      "season_2027_url": "https://farout.now/expeditions/operators/everest-base-camp/2027"
+    },
+    {
+      "slug": "annapurna",
+      "name": "Annapurna",
+      "title": "Annapurna Trekking Companies",
+      "kicker": "Nepal, the Annapurna Circuit, Annapurna Base Camp and Mardi Himal",
+      "route_count": 6,
+      "hub_url": "https://farout.now/expeditions/operators/annapurna",
+      "season_2027_url": "https://farout.now/expeditions/operators/annapurna/2027"
+    },
+    {
+      "slug": "inca-trail",
+      "name": "Inca Trail",
+      "title": "Inca Trail Tour Operators",
+      "kicker": "Peru, the Inca Trail (4-day and short), Salkantay, Lares, Choquequirao and the Inca Jungle Trek",
+      "route_count": 7,
+      "hub_url": "https://farout.now/expeditions/operators/inca-trail",
+      "season_2027_url": "https://farout.now/expeditions/operators/inca-trail/2027"
+    }
+  ]
+}
