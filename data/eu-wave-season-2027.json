@@ -1,0 +1,175 @@
+{
+  "dataset": "Far Out European Wave Season 2027 (DE, NL, FR, ES)",
+  "updated_at": "2026-12-26",
+  "license": "CC-BY-4.0",
+  "hubs": {
+    "de": "https://farout.now/de/expeditionen/2027?utm_source=github&utm_medium=opendata&utm_campaign=wave2027-eu-de",
+    "nl": "https://farout.now/nl/expedities/2027?utm_source=github&utm_medium=opendata&utm_campaign=wave2027-eu-nl",
+    "fr": "https://farout.now/fr/expeditions/2027?utm_source=github&utm_medium=opendata&utm_campaign=wave2027-eu-fr",
+    "es": "https://farout.now/es/expediciones/2027?utm_source=github&utm_medium=opendata&utm_campaign=wave2027-eu-es"
+  },
+  "multi_day_2027": [
+    {
+      "slug": "serengeti-great-migration-safari-8-day",
+      "title": "Die private Serengeti-Safari zur Gro\u00dfen Migration in 8 Tagen ab Arusha",
+      "href": "/de/expeditionen/serengeti-migration-safari-8-tage",
+      "price": "USD 4257",
+      "ops": 3,
+      "revs": 342
+    },
+    {
+      "slug": "private-tanzania-safari-6-or-7-days-from-arusha",
+      "title": "Private Tansania-Safari, 6 oder 7 Tage ab Arusha",
+      "href": "/de/expeditionen/private-tansania-safari-6-oder-7-tage-ab-arusha",
+      "price": "USD 4840",
+      "ops": 9,
+      "revs": 1800
+    },
+    {
+      "slug": "uganda-gorilla-and-chimpanzee-safari-5-to-8-days",
+      "title": "Uganda Gorilla- und Schimpansen-Safari, 5 bis 8 Tage",
+      "href": "/de/expeditionen/uganda-gorilla-und-schimpansen-safari-5-bis-8-tage",
+      "price": "USD 3429",
+      "ops": 4,
+      "revs": 185
+    },
+    {
+      "slug": "kilimanjaro-lemosho-route",
+      "title": "Kilimandscharo \u00fcber die Lemosho-Route",
+      "href": "/de/expeditionen/kilimandscharo-lemosho-route",
+      "price": "USD 3185",
+      "ops": 30,
+      "revs": 2154
+    },
+    {
+      "slug": "everest-base-camp-trek-helicopter-return",
+      "title": "Der Everest Base Camp Trek mit Helikopter-R\u00fcckflug",
+      "href": "/de/expeditionen/everest-base-camp-helikopter",
+      "price": "USD 3000",
+      "ops": 7,
+      "revs": 302
+    },
+    {
+      "slug": "everest-base-camp-trek",
+      "title": "Der Everest Base Camp Trek",
+      "href": "/de/expeditionen/everest-base-camp-trek",
+      "price": "USD 1680",
+      "ops": 36,
+      "revs": 6947
+    },
+    {
+      "slug": "iceland-ring-road-6-to-8-day-tour-from-reykjavik",
+      "title": "Island-Ringstra\u00dfe Kleingruppenreise, 6 bis 8 Tage ab Reykjavik",
+      "href": "/de/expeditionen/island-ringstrasse-rundreise-6-bis-8-tage-ab-reykjavik",
+      "price": "EUR 2173",
+      "ops": 4,
+      "revs": 2674
+    },
+    {
+      "slug": "galapagos-5-to-7-day-island-hopping-tour",
+      "title": "Gal\u00e1pagos Inselhopping, 5 bis 7 Tage",
+      "href": "/de/expeditionen/galapagos-inselhuepfen-5-bis-7-tage",
+      "price": "USD 2130",
+      "ops": 4,
+      "revs": 126
+    }
+  ],
+  "tourradar_guaranteed_q1_2027": [
+    {
+      "trip": "Kilimanjaro",
+      "operator": "Exodus Adventure Travels",
+      "name": "Rongai route",
+      "days": 8,
+      "day": "2027-01-17",
+      "priceUsd": 3960,
+      "guaranteed": true
+    },
+    {
+      "trip": "Everest Base Camp",
+      "operator": "Exodus Adventure Travels",
+      "name": "Everest Base Camp trek",
+      "days": 16,
+      "day": "2027-03-20",
+      "priceUsd": 3010,
+      "guaranteed": true
+    },
+    {
+      "trip": "Serengeti camping safari",
+      "operator": "Serengeti African Tours",
+      "name": "Serengeti, Ngorongoro and Tarangire",
+      "days": 6,
+      "day": "2027-01-01",
+      "priceUsd": 1400,
+      "guaranteed": true
+    },
+    {
+      "trip": "Torres del Paine",
+      "operator": "G Adventures",
+      "name": "W trek",
+      "days": 6,
+      "day": "2027-02-27",
+      "priceUsd": 2987,
+      "guaranteed": true
+    },
+    {
+      "trip": "Inca Trail",
+      "operator": "TreXperience",
+      "name": "The 4-day Inca Trail",
+      "days": 4,
+      "day": "2027-01-02",
+      "priceUsd": 840,
+      "guaranteed": true
+    },
+    {
+      "trip": "Lapland in winter",
+      "operator": "Exodus Adventure Travels",
+      "name": "Finnish wilderness week",
+      "days": 8,
+      "day": "2027-02-14",
+      "priceUsd": 4575,
+      "guaranteed": true
+    }
+  ],
+  "discovercars_eu_gateways": [
+    {
+      "slug": "spain-tenerife",
+      "label": "Tenerife island car rentals",
+      "country": "Spain"
+    },
+    {
+      "slug": "portugal-madeira",
+      "label": "Madeira island car rentals",
+      "country": "Portugal"
+    },
+    {
+      "slug": "iceland-reykjavik",
+      "label": "Reykjavik & Iceland 4x4 rentals",
+      "country": "Iceland"
+    },
+    {
+      "slug": "norway-tromso",
+      "label": "Tromso & Arctic Norway car rentals",
+      "country": "Norway"
+    },
+    {
+      "slug": "costa-rica",
+      "label": "Costa Rica 4x4 & cloud-forest car rentals",
+      "country": "Costa Rica"
+    },
+    {
+      "slug": "chile-punta-arenas",
+      "label": "Punta Arenas & Patagonia car rentals",
+      "country": "Chile"
+    },
+    {
+      "slug": "south-africa",
+      "label": "South Africa Garden Route & safari car rentals",
+      "country": "South Africa"
+    },
+    {
+      "slug": "morocco-marrakech",
+      "label": "Marrakech & Atlas car rentals",
+      "country": "Morocco"
+    }
+  ]
+}
