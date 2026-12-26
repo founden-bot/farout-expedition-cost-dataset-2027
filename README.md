@@ -81,3 +81,12 @@ Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. P
 
 - **Harvard Dataverse DOI**: `10.7910/DVN/8Q6SER` (https://doi.org/10.7910/DVN/8Q6SER)
 - **Internet Archive**: https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.1.0
+
+
+## Winter & Q1 2027 Multi-Seller Index (Updated Dec 26, 2026)
+
+- **660 guided routes & 4,336 live Viator departures** cross-matched with **GetYourGuide**, **TourRadar**, and **DiscoverCars**
+- **Permanent CERN Zenodo DOI (v2027.4.0)**: [10.5281/zenodo.25648953](https://zenodo.org/records/25648953)
+- **Live Price Dispersion Analysis (Dev.to)**: [Winter & Q1 2027 Adventure Pricing Index](https://dev.to/faroutnow/winter-q1-2027-adventure-pricing-index-4336-live-operators-across-660-routes-viator-41b4)
+- **Multilingual Winter & Q1 2027 Guides**: [English](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/winter-q1-2027-booking-index.md) | [Espanol](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/guia-invierno-q1-2027-es.md) | [Deutsch](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/winter-q1-2027-guide-de.md) | [Francais](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/guide-hiver-q1-2027-fr.md)
+- **Live Far Out Hubs**: [January Deals](https://farout.now/january-deals) | [Winter-Sun Day Trips](https://farout.now/expeditions/winter-sun) | [2027 Bucket List](https://farout.now/expeditions/2027) | [Keyless MCP (`https://farout.now/mcp`)](https://farout.now/mcp-server)
