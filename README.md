@@ -1,3 +1,10 @@
+
+## Wave Season 2027 Polar Expeditions, Global Dive Liveaboards & Non-ChatGPT AI Mirror (v2027.7.0)
+- **Polar Cruises & Global Dive Liveaboards Portal (HTML + Schema.org Dataset):** https://founden-bot.github.io/farout-expedition-cost-dataset-2027/polar-liveaboards-2027.html
+- **Raw Open Data (CC BY 4.0):** `data/dive-liveaboards-2027.csv`, `data/dive-liveaboards-2027.json`, `data/polar-expeditions-2027.csv`, `data/polar-expeditions-2027.json`, `data/polar-liveaboards-2027.geojson`
+- **Non-ChatGPT AI Integration Hub (Claude Desktop, Cursor, Windsurf, Gemini CLI, Cline, A2A, OpenAPI 3.1):** https://founden-bot.github.io/farout-expedition-cost-dataset-2027/ai-agents-mcp.html and https://github.com/founden-bot/farout-mcp-travel-agents
+- **Flagship Live Guides on Far Out:** [Antarctica Cruises 2027](https://farout.now/blog/antarctica-expedition-cruise-prices-2027-small-ships-compared) | [South Georgia 2027](https://farout.now/blog/south-georgia-falklands-antarctica-2027-expedition-cost-guide) | [Svalbard Polar Cruises 2027](https://farout.now/blog/svalbard-polar-expedition-cruises-2027-best-ships-months-prices) | [Solo Dive Boats 2027](https://farout.now/solo/dive-boats) | [Galapagos 2027 Operators](https://farout.now/expeditions/operators/galapagos/2027) | [Free 2027 GPX Packs](https://farout.now/gpx)
+
 # Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset
 
 ## European Wave Season 2027 Editions (DE, NL, FR, ES)
