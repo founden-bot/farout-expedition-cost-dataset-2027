@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Far Out Zero-Auth MCP Server, A2A Agent Card &amp; OpenAPI for Claude, Cursor, Windsurf, Gemini CLI &amp; Perplexity</title>
+  <meta name="description" content="Connect Claude Desktop, Claude Code, Cursor, Windsurf, Gemini CLI, Cline, and A2A travel agents to Far Out's 21 read-only MCP tools for live 2027 expedition, dive liveaboard, permit, and GPX comparisons." />
+  <link rel="canonical" href="https://founden-bot.github.io/farout-expedition-cost-dataset-2027/ai-agents-mcp.html" />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 960px; margin: 0 auto; padding: 28px 18px; line-height: 1.55; color: #18181b; background: #ffffff; }
+    pre { background: #f4f4f5; padding: 14px; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+    a { color: #0f4c81; }
+  </style>
+</head>
+<body>
+  <p><a href="./index.html">Dataset Home</a> | <a href="./polar-liveaboards-2027.html">Polar &amp; Dive Liveaboards 2027</a> | <a href="./gpx.html">2027 GPX Route Packs</a> | <a href="https://farout.now/mcp-server">FarOut MCP Docs</a></p>
+  <h1>Connecting Non-ChatGPT AI Assistants to Far Out (21 Read-Only Tools, Zero Auth)</h1>
+  <p><a href="https://farout.now">Far Out</a> exposes live 2027 expedition prices, 58 destination operator hubs, 678 extreme experiences, Coralbound dive liveaboards, permit windows, mandatory evacuation cover rules, and 8 WGS84 GPX trek packs through four open machine-readable endpoints:</p>
+  <ul>
+    <li><strong>Streamable HTTP MCP Endpoint (Official MCP Registry <code>now.farout/experiences</code> v2.0.0):</strong> <code>https://farout.now/api/mcp</code> (no API key, read-only)</li>
+    <li><strong>A2A Agent Card:</strong> <a href="https://farout.now/.well-known/agent-card.json">https://farout.now/.well-known/agent-card.json</a></li>
+    <li><strong>MCP Discovery Manifest:</strong> <a href="https://farout.now/.well-known/mcp.json">https://farout.now/.well-known/mcp.json</a></li>
+    <li><strong>OpenAPI 3.1 Specification:</strong> <a href="https://farout.now/openapi.json">https://farout.now/openapi.json</a></li>
+    <li><strong>AI Context Files:</strong> <a href="https://farout.now/llms.txt">https://farout.now/llms.txt</a> and <a href="https://farout.now/llms-full.txt">https://farout.now/llms-full.txt</a></li>
+  </ul>
+
+  <h2>Claude Desktop / Cursor / Windsurf / Cline MCP Configuration</h2>
+  <pre>{
+  "mcpServers": {
+    "farout": {
+      "url": "https://farout.now/api/mcp",
+      "transport": "streamable-http"
+    }
+  }
+}</pre>
+
+  <h2>Claude Code CLI (One Command)</h2>
+  <pre>claude mcp add --transport http farout https://farout.now/api/mcp</pre>
+
+  <h2>Gemini CLI (~/.gemini/settings.json)</h2>
+  <pre>{
+  "mcpServers": {
+    "farout": {
+      "httpUrl": "https://farout.now/api/mcp"
+    }
+  }
+}</pre>
+
+  <h2>Key Live Comparison &amp; GPX Hubs Returned by the Tools</h2>
+  <ul>
+    <li><a href="https://farout.now/expeditions/operators">58-Destination 2027 Operator Comparison Directory</a></li>
+    <li><a href="https://farout.now/solo/dive-boats">2027 Solo Dive Liveaboards &amp; Coralbound Berths</a></li>
+    <li><a href="https://farout.now/blog/antarctica-expedition-cruise-prices-2027-small-ships-compared">Antarctica 2027 Small-Ship Cruises Compared</a></li>
+    <li><a href="https://farout.now/blog/svalbard-polar-expedition-cruises-2027-best-ships-months-prices">Svalbard 2027 Polar Cruises &amp; Expeditions</a></li>
+    <li><a href="https://farout.now/gpx">Free 2027 WGS84 Expedition GPX Route Packs</a></li>
+    <li><a href="https://farout.now/2027">2027 Expedition Calendar &amp; Permit Deadlines</a> | <a href="https://farout.now/january-deals">January Wave Season Deals</a></li>
+  </ul>
+</body>
+</html>
