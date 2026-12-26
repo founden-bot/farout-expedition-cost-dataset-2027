@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Annapurna Circuit via Thorong La Pass (12 to 14 Days)</name>
+    <desc>Key villages and acclimatization checkpoints from Besisahar up the Marsyangdi Valley to Manang, over 5,416 m Thorong La Pass, and down into Muktinath and Jomsom. Region: Nepal. Duration: 12 to 14 days (160 km, max 5416 m). Best window: Mar to May and Oct to Nov 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/annapurna?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <author>
+      <name>Far Out</name>
+      <link href="https://farout.now/gpx">
+        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+      </link>
+    </author>
+    <copyright author="Far Out">
+      <year>2026</year>
+      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    </copyright>
+    <link href="https://farout.now/expeditions/operators/annapurna?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 58 Annapurna operators on Far Out</text>
+    </link>
+    <time>2026-12-26T20:00:00Z</time>
+    <keywords>Nepal, annapurna-circuit-thorong-la, 2027 expedition, guided trek, GPX</keywords>
+  </metadata>
+  <wpt lat="28.2314" lon="84.3775">
+    <ele>760</ele>
+    <name>Besisahar</name>
+    <desc>Stage 1: Traditional circuit start (760 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.5161" lon="84.3578">
+    <ele>1860</ele>
+    <name>Dharapani</name>
+    <desc>Stage 2: ACAP checkpoint (1860 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.5536" lon="84.2367">
+    <ele>2670</ele>
+    <name>Chame</name>
+    <desc>Stage 3: Manang district headquarters (2670 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.6131" lon="84.1511">
+    <ele>3300</ele>
+    <name>Upper Pisang</name>
+    <desc>Stage 4: High route trail village (3300 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.6667" lon="84.0228">
+    <ele>3519</ele>
+    <name>Manang</name>
+    <desc>Stage 5: Mandatory acclimatization stop (3519 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.7322" lon="83.9722">
+    <ele>4050</ele>
+    <name>Yak Kharka</name>
+    <desc>Stage 6: High alpine pasture stop (4050 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.7794" lon="83.9658">
+    <ele>4525</ele>
+    <name>Thorong Phedi</name>
+    <desc>Stage 7: Pass staging lodge (4525 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.7936" lon="83.9378">
+    <ele>5416</ele>
+    <name>Thorong La Pass</name>
+    <desc>Stage 8: Highest pass on the circuit (5416 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.8167" lon="83.8714">
+    <ele>3800</ele>
+    <name>Muktinath</name>
+    <desc>Stage 9: Mustang descent temple town (3800 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="28.7800" lon="83.7231">
+    <ele>2743</ele>
+    <name>Jomsom</name>
+    <desc>Stage 10: Kali Gandaki flight and road hub (2743 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Annapurna Circuit via Thorong La Pass (12 to 14 Days)</name>
+    <desc>Key villages and acclimatization checkpoints from Besisahar up the Marsyangdi Valley to Manang, over 5,416 m Thorong La Pass, and down into Muktinath and Jomsom. Region: Nepal. Duration: 12 to 14 days (160 km, max 5416 m). Best window: Mar to May and Oct to Nov 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/annapurna?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <link href="https://farout.now/expeditions/operators/annapurna?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Compare 58 Annapurna operators</text>
+    </link>
+    <type>Hiking</type>
+    <trkseg>
+      <trkpt lat="28.2314" lon="84.3775">
+        <ele>760</ele>
+        <name>Besisahar</name>
+      </trkpt>
+      <trkpt lat="28.5161" lon="84.3578">
+        <ele>1860</ele>
+        <name>Dharapani</name>
+      </trkpt>
+      <trkpt lat="28.5536" lon="84.2367">
+        <ele>2670</ele>
+        <name>Chame</name>
+      </trkpt>
+      <trkpt lat="28.6131" lon="84.1511">
+        <ele>3300</ele>
+        <name>Upper Pisang</name>
+      </trkpt>
+      <trkpt lat="28.6667" lon="84.0228">
+        <ele>3519</ele>
+        <name>Manang</name>
+      </trkpt>
+      <trkpt lat="28.7322" lon="83.9722">
+        <ele>4050</ele>
+        <name>Yak Kharka</name>
+      </trkpt>
+      <trkpt lat="28.7794" lon="83.9658">
+        <ele>4525</ele>
+        <name>Thorong Phedi</name>
+      </trkpt>
+      <trkpt lat="28.7936" lon="83.9378">
+        <ele>5416</ele>
+        <name>Thorong La Pass</name>
+      </trkpt>
+      <trkpt lat="28.8167" lon="83.8714">
+        <ele>3800</ele>
+        <name>Muktinath</name>
+      </trkpt>
+      <trkpt lat="28.7800" lon="83.7231">
+        <ele>2743</ele>
+        <name>Jomsom</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
