@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Dolomites Alta Via 1 (9 to 10 Days)</name>
+    <desc>North-to-south Dolomites rifugio traverse from Lago di Braies across Fanes, Rifugio Lagazuoi, Nuvolau, Passo Giau, Coldai, Tissi, and Passo Duran to La Pissa. Region: Italy. Duration: 9 to 10 days (120 km, max 2752 m). Best window: Late Jun to mid-Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/routes/alta-via-1-dolomites-huts?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <author>
+      <name>Far Out</name>
+      <link href="https://farout.now/gpx">
+        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+      </link>
+    </author>
+    <copyright author="Far Out">
+      <year>2026</year>
+      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    </copyright>
+    <link href="https://farout.now/routes/alta-via-1-dolomites-huts?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Alta Via 1 huts &amp; 2027 operators on Far Out</text>
+    </link>
+    <time>2026-12-26T20:00:00Z</time>
+    <keywords>Italy, dolomites-alta-via-1, 2027 expedition, guided trek, GPX</keywords>
+  </metadata>
+  <wpt lat="46.6944" lon="12.0853">
+    <ele>1496</ele>
+    <name>Lago di Braies</name>
+    <desc>Stage 1: Northern trailhead (1496 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.6525" lon="12.0631">
+    <ele>2327</ele>
+    <name>Rifugio Biella</name>
+    <desc>Stage 2: Stage 1 mountain hut (2327 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.6078" lon="12.0128">
+    <ele>2060</ele>
+    <name>Rifugio Fanes</name>
+    <desc>Stage 3: Fanes plateau hub (2060 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.5278" lon="12.0086">
+    <ele>2752</ele>
+    <name>Rifugio Lagazuoi</name>
+    <desc>Stage 4: Highest rifugio on AV1 (2752 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.4944" lon="12.0458">
+    <ele>2575</ele>
+    <name>Rifugio Nuvolau</name>
+    <desc>Stage 5: Summit ridge hut (2575 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.4828" lon="12.0539">
+    <ele>2236</ele>
+    <name>Passo Giau</name>
+    <desc>Stage 6: Mid-route road pass (2236 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.4214" lon="12.1047">
+    <ele>1783</ele>
+    <name>Rifugio Staulanza</name>
+    <desc>Stage 7: Monte Pelmo pass hut (1783 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.3956" lon="12.0697">
+    <ele>2135</ele>
+    <name>Rifugio Coldai</name>
+    <desc>Stage 8: Civetta north shoulder (2135 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.3694" lon="12.0333">
+    <ele>2250</ele>
+    <name>Rifugio Tissi</name>
+    <desc>Stage 9: Civetta west wall view (2250 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.3292" lon="12.0358">
+    <ele>1714</ele>
+    <name>Rifugio Vazzoler</name>
+    <desc>Stage 10: Forest valley rifugio (1714 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.3256" lon="12.0958">
+    <ele>1601</ele>
+    <name>Passo Duran</name>
+    <desc>Stage 11: Road pass resupply (1601 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.2386" lon="12.1539">
+    <ele>1632</ele>
+    <name>Rifugio Pian de Fontana</name>
+    <desc>Stage 12: Final night rifugio (1632 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <wpt lat="46.2089" lon="12.1422">
+    <ele>452</ele>
+    <name>La Pissa</name>
+    <desc>Stage 13: Southern bus stop finish (452 m)</desc>
+    <sym>Flag, Blue</sym>
+  </wpt>
+  <trk>
+    <name>Dolomites Alta Via 1 (9 to 10 Days)</name>
+    <desc>North-to-south Dolomites rifugio traverse from Lago di Braies across Fanes, Rifugio Lagazuoi, Nuvolau, Passo Giau, Coldai, Tissi, and Passo Duran to La Pissa. Region: Italy. Duration: 9 to 10 days (120 km, max 2752 m). Best window: Late Jun to mid-Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/routes/alta-via-1-dolomites-huts?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <link href="https://farout.now/routes/alta-via-1-dolomites-huts?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
+      <text>Alta Via 1 huts &amp; 2027 operators</text>
+    </link>
+    <type>Hiking</type>
+    <trkseg>
+      <trkpt lat="46.6944" lon="12.0853">
+        <ele>1496</ele>
+        <name>Lago di Braies</name>
+      </trkpt>
+      <trkpt lat="46.6525" lon="12.0631">
+        <ele>2327</ele>
+        <name>Rifugio Biella</name>
+      </trkpt>
+      <trkpt lat="46.6078" lon="12.0128">
+        <ele>2060</ele>
+        <name>Rifugio Fanes</name>
+      </trkpt>
+      <trkpt lat="46.5278" lon="12.0086">
+        <ele>2752</ele>
+        <name>Rifugio Lagazuoi</name>
+      </trkpt>
+      <trkpt lat="46.4944" lon="12.0458">
+        <ele>2575</ele>
+        <name>Rifugio Nuvolau</name>
+      </trkpt>
+      <trkpt lat="46.4828" lon="12.0539">
+        <ele>2236</ele>
+        <name>Passo Giau</name>
+      </trkpt>
+      <trkpt lat="46.4214" lon="12.1047">
+        <ele>1783</ele>
+        <name>Rifugio Staulanza</name>
+      </trkpt>
+      <trkpt lat="46.3956" lon="12.0697">
+        <ele>2135</ele>
+        <name>Rifugio Coldai</name>
+      </trkpt>
+      <trkpt lat="46.3694" lon="12.0333">
+        <ele>2250</ele>
+        <name>Rifugio Tissi</name>
+      </trkpt>
+      <trkpt lat="46.3292" lon="12.0358">
+        <ele>1714</ele>
+        <name>Rifugio Vazzoler</name>
+      </trkpt>
+      <trkpt lat="46.3256" lon="12.0958">
+        <ele>1601</ele>
+        <name>Passo Duran</name>
+      </trkpt>
+      <trkpt lat="46.2386" lon="12.1539">
+        <ele>1632</ele>
+        <name>Rifugio Pian de Fontana</name>
+      </trkpt>
+      <trkpt lat="46.2089" lon="12.1422">
+        <ele>452</ele>
+        <name>La Pissa</name>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
