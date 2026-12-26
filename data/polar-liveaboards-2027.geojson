@@ -1,0 +1,633 @@
+{
+  "type": "FeatureCollection",
+  "name": "FarOut Wave Season 2027 Polar Expeditions & Global Dive Liveaboards",
+  "license": "CC-BY-4.0",
+  "source": "https://farout.now",
+  "updated": "2026-12-26",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.6,
+          -1
+        ]
+      },
+      "properties": {
+        "key": "raja-ampat-10-nights-indo-master-liveaboard",
+        "category": "dive-liveaboard",
+        "title": "Dive Raja Ampat from Misool to the Dampier Strait on a ten-night liveaboard",
+        "operator": "Master Liveaboards",
+        "place": "Raja Ampat: Misool and the Dampier Strait",
+        "country": "Indonesia",
+        "region": "asia",
+        "price_amount": 6040,
+        "price_currency": "USD",
+        "duration": "10 nights (7 night version also sold)",
+        "season": "The 10-night sailings with places leave Sorong on 8 January 2027, 16 January, 5 March, 16 March and 20 December 2028.",
+        "farout_url": "https://farout.now/experiences/raja-ampat-10-nights-indo-master-liveaboard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.5,
+          -8.55
+        ]
+      },
+      "properties": {
+        "key": "komodo-10-nights-indo-master-liveaboard",
+        "category": "dive-liveaboard",
+        "title": "Dive Komodo's strong currents and manta waters on a ten-night liveaboard",
+        "operator": "Master Liveaboards",
+        "place": "Komodo National Park",
+        "country": "Indonesia",
+        "region": "asia",
+        "price_amount": 5650,
+        "price_currency": "USD",
+        "duration": "10 nights (7 night version also sold)",
+        "season": "The 10-night sailings with places leave on 28 June and 1 September 2027 and 1 August 2028; 7-night sailings run through July and August.",
+        "farout_url": "https://farout.now/experiences/komodo-10-nights-indo-master-liveaboard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.5,
+          -5.5
+        ]
+      },
+      "properties": {
+        "key": "banda-sea-indo-master-liveaboard",
+        "category": "dive-liveaboard",
+        "title": "Sail to the Banda Sea's isolated volcanic islands and dive Serua's hammerhead site",
+        "operator": "Master Liveaboards",
+        "place": "Banda Islands, Nil Desperandum and Serua",
+        "country": "Indonesia",
+        "region": "asia",
+        "price_amount": 4522,
+        "price_currency": "USD",
+        "duration": "7 or 10 nights",
+        "season": "Sailings run in September and October. The 2027 ones are full; one sailing still has places, 14 to 21 October 2028, for 7 nights.",
+        "farout_url": "https://farout.now/experiences/banda-sea-indo-master-liveaboard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.82,
+          1.38
+        ]
+      },
+      "properties": {
+        "key": "galapagos-master-wolf-darwin-liveaboard",
+        "category": "dive-liveaboard",
+        "title": "Dive the shark-filled currents of Wolf and Darwin on a Gal\u00e1pagos liveaboard",
+        "operator": "Master Liveaboards",
+        "place": "Wolf and Darwin islands",
+        "country": "Ecuador",
+        "region": "latin-america",
+        "price_amount": 7357,
+        "price_currency": "USD",
+        "duration": "8 days, 7 nights",
+        "season": "Sailings run nearly every week. The next with places leave on 7 January, 12 and 19 April and 10 May 2027.",
+        "farout_url": "https://farout.now/experiences/galapagos-master-wolf-darwin-liveaboard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.98,
+          18.8
+        ]
+      },
+      "properties": {
+        "key": "socorro-giant-manta-liveaboard-nautilus",
+        "category": "dive-liveaboard",
+        "title": "Dive with giant mantas and sharks at the Socorro Islands, 240 miles out in the Pacific",
+        "operator": "Nautilus Liveaboards",
+        "place": "Revillagigedo Archipelago (Socorro Islands)",
+        "country": "Mexico",
+        "region": "latin-america",
+        "price_amount": 3295,
+        "price_currency": "USD",
+        "duration": "9 days / 8 nights or 11 days / 10 nights",
+        "season": "November to July; the next departure on 26 Nov 2026 was on 27 November 2026.",
+        "farout_url": "https://farout.now/experiences/socorro-giant-manta-liveaboard-nautilus"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.06,
+          5.53
+        ]
+      },
+      "properties": {
+        "key": "cocos-island-okeanos-aggressor-liveaboard",
+        "category": "dive-liveaboard",
+        "title": "Cross 36 hours of open Pacific to dive Cocos Island's schooling hammerheads",
+        "operator": "Aggressor Adventures (Okeanos Aggressor II)",
+        "place": "Cocos Island",
+        "country": "Costa Rica",
+        "region": "latin-america",
+        "price_amount": 5549,
+        "price_currency": "USD",
+        "duration": "8, 10 or 12 nights",
+        "season": "Charters through 2027 at Aggressor's 2027 rates; check sailing dates on its Cocos page.",
+        "farout_url": "https://farout.now/experiences/cocos-island-okeanos-aggressor-liveaboard"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.4,
+          7.2
+        ]
+      },
+      "properties": {
+        "key": "palau-spawning-aggregations-liveaboard-palau-siren",
+        "category": "dive-liveaboard",
+        "title": "Dive Palau's mass spawning aggregations on a moon-timed liveaboard",
+        "operator": "Master Liveaboards",
+        "place": "Rock Islands Southern Lagoon",
+        "country": "Palau",
+        "region": "oceania",
+        "price_amount": 5960,
+        "price_currency": "USD",
+        "duration": "11 days, 10 nights",
+        "season": "Full moon trips run from about October to May and new moon trips from about November to September. The next with places leave on 24 April, 13 May, 24 August and 23 September 2027.",
+        "farout_url": "https://farout.now/experiences/palau-spawning-aggregations-liveaboard-palau-siren"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          134.221,
+          7.135
+        ]
+      },
+      "properties": {
+        "key": "palau-blue-corner-sharks-mantas-aggressor",
+        "category": "dive-liveaboard",
+        "title": "Dive Palau's shark-filled channels and its manta cleaning station from a liveaboard",
+        "operator": "Aggressor Adventures (Palau Aggressor II)",
+        "place": "Blue Corner",
+        "country": "Palau",
+        "region": "oceania",
+        "price_amount": 3935,
+        "price_currency": "USD",
+        "duration": "7 nights (one 10-night trip in October 2027)",
+        "season": "Year round, Sunday to Sunday. On 26 Nov 2026 the booking search showed space on the weeks from 2 May to 20 June, 12 September to 3 October, a 10-night trip from 14 October and most weeks from 31 October to 26 December 2027; January to April and July to August showed none.",
+        "farout_url": "https://farout.now/experiences/palau-blue-corner-sharks-mantas-aggressor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.4,
+          11.6
+        ]
+      },
+      "properties": {
+        "key": "bikini-atoll-nuclear-ghost-fleet-liveaboard-pacific-master",
+        "category": "dive-liveaboard",
+        "title": "Technical-dive the nuclear test fleet sunk at Bikini Atoll",
+        "operator": "Master Liveaboards",
+        "place": "Bikini Atoll",
+        "country": "Marshall Islands",
+        "region": "oceania",
+        "price_amount": 8635,
+        "price_currency": "USD",
+        "duration": "11 nights (10, 12 and 13 nights also run)",
+        "season": "No 2027 sailings are listed. Of the 2028 sailings, 13 May to 9 October, four still have places: 13 and 27 May and 10 and 22 June.",
+        "farout_url": "https://farout.now/experiences/bikini-atoll-nuclear-ghost-fleet-liveaboard-pacific-master"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.78,
+          7.42
+        ]
+      },
+      "properties": {
+        "key": "truk-lagoon-wreck-liveaboard-pacific-master",
+        "category": "dive-liveaboard",
+        "title": "Dive the sunken Japanese fleet of Truk Lagoon from a liveaboard",
+        "operator": "Master Liveaboards (Pacific Master)",
+        "place": "Truk Lagoon",
+        "country": "Micronesia",
+        "region": "oceania",
+        "price_amount": 3336,
+        "price_currency": "USD",
+        "duration": "8 to 10 nights",
+        "season": "Sailings run all year, most of them 8 to 10 nights. The next with places leave on 30 December 2026, 23 January, 4 February and 15 February 2027.",
+        "farout_url": "https://farout.now/experiences/truk-lagoon-wreck-liveaboard-pacific-master"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8,
+          26.3
+        ]
+      },
+      "properties": {
+        "key": "brothers-daedalus-elphinstone-shark-liveaboard-red-sea-master",
+        "category": "dive-liveaboard",
+        "title": "Dive hammerheads and oceanic whitetips at the Red Sea's far offshore reefs",
+        "operator": "Master Liveaboards",
+        "place": "Brothers Islands, Daedalus and Elphinstone",
+        "country": "Egypt",
+        "region": "africa",
+        "price_amount": 1743,
+        "price_currency": "USD",
+        "duration": "8 days, 7 nights",
+        "season": "Weekly sailings from April to early November; 2027 runs from 3 April to 6 November and 2028 from 22 April to 28 October.",
+        "farout_url": "https://farout.now/experiences/brothers-daedalus-elphinstone-shark-liveaboard-red-sea-master"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.95,
+          8.85
+        ]
+      },
+      "properties": {
+        "key": "tubbataha-reefs-liveaboard-master-liveaboards",
+        "category": "dive-liveaboard",
+        "title": "Dive Tubbataha Reefs, the Philippines' UNESCO marine park, on a six-night liveaboard",
+        "operator": "Master Liveaboards",
+        "place": "Tubbataha Reefs Natural Park",
+        "country": "Philippines",
+        "region": "asia",
+        "price_amount": 4200,
+        "price_currency": "USD",
+        "duration": "6 nights",
+        "season": "Sailings run from late February to mid June. The next with places leave weekly from 11 May to 15 June 2027, on two boats, the Tubbataha Master and the Philippine Siren.",
+        "farout_url": "https://farout.now/experiences/tubbataha-reefs-liveaboard-master-liveaboards"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.4,
+          -0.1
+        ]
+      },
+      "properties": {
+        "key": "maldives-far-south-liveaboard-master-liveaboards",
+        "category": "dive-liveaboard",
+        "title": "Dive the Maldives' far south across the Equator: Huvadhoo, Fuvahmulah and Addu",
+        "operator": "Master Liveaboards",
+        "place": "Huvadhoo, Fuvahmulah and Addu atolls",
+        "country": "Maldives",
+        "region": "asia",
+        "price_amount": 3374,
+        "price_currency": "USD",
+        "duration": "7 nights (10 night version also listed)",
+        "season": "Sailings run from January to March. In 2027 two still have places, 25 January and 2 February, both for seven nights.",
+        "farout_url": "https://farout.now/experiences/maldives-far-south-liveaboard-master-liveaboards"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -36.5,
+          -54.28
+        ]
+      },
+      "properties": {
+        "key": "bark-europa-scotia-arc-south-georgia-antarctica",
+        "category": "polar-expedition",
+        "title": "Crew a square-rigged tall ship across the Southern Ocean to South Georgia and Antarctica",
+        "operator": "Bark EUROPA",
+        "place": "South Georgia and the Antarctic Peninsula",
+        "country": "South Georgia",
+        "region": "antarctica",
+        "price_amount": 14750,
+        "price_currency": "EUR",
+        "duration": "42 days",
+        "season": "16 November to 27 December 2027; bookings for the 2027-28 Antarctic season opened on 23 November 2026.",
+        "farout_url": "https://farout.now/experiences/bark-europa-scotia-arc-south-georgia-antarctica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.81,
+          -71.53
+        ]
+      },
+      "properties": {
+        "key": "white-desert-antarctica-in-a-day",
+        "category": "polar-expedition",
+        "title": "Fly from Cape Town to Antarctica and back in a day",
+        "operator": "White Desert",
+        "place": "Wolf's Fang Runway",
+        "country": "Antarctica",
+        "region": "antarctica",
+        "price_amount": 16500,
+        "price_currency": "USD",
+        "duration": "One day",
+        "season": "White Desert's season runs from mid-November to mid-February, and the day trip is offered through the whole season; dates are on its Dates & Prices page.",
+        "farout_url": "https://farout.now/experiences/white-desert-antarctica-in-a-day"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.13,
+          -70.62
+        ]
+      },
+      "properties": {
+        "key": "white-desert-emperor-chicks-blue-tunnels",
+        "category": "polar-expedition",
+        "title": "Watch emperor penguin chicks take their first steps in Antarctica",
+        "operator": "White Desert",
+        "place": "Atka Bay emperor penguin colony",
+        "country": "Antarctica",
+        "region": "antarctica",
+        "price_amount": 65000,
+        "price_currency": "USD",
+        "duration": "6 days",
+        "season": "Early season only, in November. The 2026 departures (19 and 25 Nov) have gone; the reseller Chimu Adventures lists 19 and 25 Nov 2027.",
+        "farout_url": "https://farout.now/experiences/white-desert-emperor-chicks-blue-tunnels"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.617,
+          -78.525
+        ]
+      },
+      "properties": {
+        "key": "mount-vinson-ale",
+        "category": "polar-expedition",
+        "title": "Climb Mount Vinson, 4,892 m, the highest peak in Antarctica",
+        "operator": "Antarctic Logistics & Expeditions (ALE)",
+        "place": "Mount Vinson",
+        "country": "Antarctica",
+        "region": "antarctica",
+        "price_amount": 57900,
+        "price_currency": "USD",
+        "duration": "12 days",
+        "season": "Departures on 26 Nov, 7 Dec, 18 Dec and 30 Dec 2026 and 10 Jan 2027, all shown available on 25 Nov 2026; the same dates are listed for 2027-28 with pricing still to be set.",
+        "farout_url": "https://farout.now/experiences/mount-vinson-ale"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2,
+          -79.77
+        ]
+      },
+      "properties": {
+        "key": "ski-antarctica-adventure-consultants",
+        "category": "polar-expedition",
+        "title": "Ski Antarctica on a week-long ski safari, flown in from Chile",
+        "operator": "Adventure Consultants",
+        "place": "Antarctic interior",
+        "country": "Antarctica",
+        "region": "antarctica",
+        "price_amount": 40125,
+        "price_currency": "USD",
+        "duration": "16 days, Punta Arenas to Punta Arenas",
+        "season": "December and January; dates are set on enquiry.",
+        "farout_url": "https://farout.now/experiences/ski-antarctica-adventure-consultants"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.26,
+          -79.77
+        ]
+      },
+      "properties": {
+        "key": "antarctic-ice-marathon-union-glacier",
+        "category": "polar-expedition",
+        "title": "Run a marathon on the ice at Union Glacier, Antarctica",
+        "operator": "Antarctic Ice Marathon",
+        "place": "Union Glacier",
+        "country": "Antarctica",
+        "region": "antarctica",
+        "price_amount": 24000,
+        "price_currency": "USD",
+        "duration": "7 days from Punta Arenas (9 to 15 Dec), weather permitting",
+        "season": "One annual race in December at Union Glacier (80 degrees South). Registration is open for the 2027 edition (provisional dates 9 to 15 December 2027, race day 13 December).",
+        "farout_url": "https://farout.now/experiences/antarctic-ice-marathon-union-glacier"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.63,
+          78.22
+        ]
+      },
+      "properties": {
+        "key": "svalbard-winter-wild-camp-expedition-mba",
+        "category": "polar-expedition",
+        "title": "Haul a sled into the Svalbard winter and wild camp on polar bear watch",
+        "operator": "Much Better Adventures",
+        "place": "Longyearbyen and Advent Valley",
+        "country": "Norway",
+        "region": "europe",
+        "price_amount": 2890,
+        "price_currency": "GBP",
+        "duration": "7 days, 6 nights",
+        "season": "Three departures in 2027: 22 Mar, 29 Mar and 5 Apr.",
+        "farout_url": "https://farout.now/experiences/svalbard-winter-wild-camp-expedition-mba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.646,
+          78.223
+        ]
+      },
+      "properties": {
+        "key": "hurtigruten-svalbard-3-day-dogsled-expedition",
+        "category": "polar-expedition",
+        "title": "Cross 110 km of Svalbard behind a six-dog team on a three-day expedition",
+        "operator": "Green Dog Svalbard",
+        "place": "Longyearbyen",
+        "country": "Norway (Svalbard)",
+        "region": "europe",
+        "price_amount": 25900,
+        "price_currency": "NOK",
+        "duration": "3 days, 2 nights",
+        "season": "February to May, with Wednesday starts listed on the operator\u2019s page.",
+        "farout_url": "https://farout.now/experiences/hurtigruten-svalbard-3-day-dogsled-expedition"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6,
+          78
+        ]
+      },
+      "properties": {
+        "key": "svalbard-east-coast-snowmobile-expedition-poli-arctici",
+        "category": "polar-expedition",
+        "title": "Snowmobile 100 km across Spitsbergen to camp two nights on the sea ice coast where the polar bears are",
+        "operator": "Poli Arctici",
+        "place": "Mohn Bay, Storfjorden",
+        "country": "Norway",
+        "region": "europe",
+        "price_amount": 18900,
+        "price_currency": "NOK",
+        "duration": "3 days",
+        "season": "March to mid-May; dates and availability by email with Poli Arctici.",
+        "farout_url": "https://farout.now/experiences/svalbard-east-coast-snowmobile-expedition-poli-arctici"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8,
+          78
+        ]
+      },
+      "properties": {
+        "key": "svalbard-five-glaciers-sea-kayak-expedition-kandoo",
+        "category": "polar-expedition",
+        "title": "Sea kayak and camp beside five glaciers on Svalbard",
+        "operator": "Kandoo Adventures",
+        "place": "Isfjorden",
+        "country": "Norway",
+        "region": "europe",
+        "price_amount": 4199,
+        "price_currency": "GBP",
+        "duration": "11 days (about 8 days paddling and camping)",
+        "season": "One 2027 departure, 25 June to 4 July.",
+        "farout_url": "https://farout.now/experiences/svalbard-five-glaciers-sea-kayak-expedition-kandoo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.305,
+          66.491
+        ]
+      },
+      "properties": {
+        "key": "greenland-ice-cap-spring-crossing-ousland",
+        "category": "polar-expedition",
+        "title": "Ski across the Greenland ice cap from west to east, hauling your own sled for a month",
+        "operator": "Ousland Colliard Explorers",
+        "place": "Greenland ice sheet (Kangerlussuaq to Isortoq)",
+        "country": "Greenland",
+        "region": "north-america",
+        "price_amount": 16500,
+        "price_currency": "EUR",
+        "duration": "32 days (about 28 to 32 on the ice)",
+        "season": "Meet-up 29 April 2027 in Kangerlussuaq, about 32 days in all. The company also runs an east to west fall crossing from 11 Aug 2027 and the Nansen line coast to coast from Isortoq to Nuuk from 8 Aug 2027 (EUR 23,000, 34 days or more).",
+        "farout_url": "https://farout.now/experiences/greenland-ice-cap-spring-crossing-ousland"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.3,
+          66.97
+        ]
+      },
+      "properties": {
+        "key": "arctic-circle-trail-winter-ski-expedition",
+        "category": "polar-expedition",
+        "title": "Ski the Arctic Circle Trail in winter, 160 km across Greenland pulling a 40 kg pulka",
+        "operator": "Expeditions Unlimited",
+        "place": "Arctic Circle Trail",
+        "country": "Greenland",
+        "region": "north-america",
+        "price_amount": 6850,
+        "price_currency": "EUR",
+        "duration": "13 days",
+        "season": "The next departure is 13 February 2028; no 2027 departure was listed on 26 Nov 2026.",
+        "farout_url": "https://farout.now/experiences/arctic-circle-trail-winter-ski-expedition"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8,
+          59.07
+        ]
+      },
+      "properties": {
+        "key": "polar-bear-walking-safari-seal-river-churchill-wild",
+        "category": "polar-expedition",
+        "title": "Walk on the tundra with polar bears on the Hudson Bay coast",
+        "operator": "Churchill Wild",
+        "place": "Seal River Heritage Lodge",
+        "country": "Canada",
+        "region": "north-america",
+        "price_amount": 19295,
+        "price_currency": "CAD",
+        "duration": "7 or 8 days, Winnipeg to Winnipeg",
+        "season": "Late October to late November, when the bears gather on the coast before the bay freezes. One male share is left on the 23 to 29 October 2027 trip and every other 2027 date is sold out; 2028 dates are open, three rooms on 20 to 26 October 2028.",
+        "farout_url": "https://farout.now/experiences/polar-bear-walking-safari-seal-river-churchill-wild"
+      }
+    }
+  ]
+}
