@@ -1,0 +1,28 @@
+# Far Out 2027 Wave Season Expedition, Polar Cruise & Dive Liveaboard Open Dataset (CC BY 4.0)
+
+> Verified 2027 pricing, operator comparison tables, permit cutoffs, solo single-supplement benchmarks, and WGS84 GPX 1.1 trek waypoints from Far Out (https://farout.now).
+
+## Primary Live Endpoints on farout.now
+- Live AI Summary: https://farout.now/llms.txt
+- Full Machine-Readable Index: https://farout.now/llms-full.txt
+- Free Remote MCP Server (21 tools, Streamable HTTP, no auth): https://farout.now/mcp
+- A2A Agent Card (v2.0.0, 21 skills): https://farout.now/.well-known/agent-card.json
+- OpenAPI Spec: https://farout.now/openapi.json
+
+## High-Intent 2027 Wave Season Comparison Pages
+- Antarctica 2027 Small-Ship Cruises & Last-Minute Deals: https://farout.now/routes/antarctica-expedition-last-minute-deals
+- Svalbard & High Arctic 2027 Polar Expeditions: https://farout.now/routes/svalbard-arctic-expedition
+- Galapagos 2027 Liveaboard & Diving Cost Guide: https://farout.now/routes/galapagos-liveaboard-diving-cost
+- Solo Dive Boats & Liveaboard Berths (Zero Single Supplement): https://farout.now/solo/dive-boats
+- Raja Ampat 10-Night Liveaboard (USD 6,040): https://farout.now/experiences/raja-ampat-10-nights-indo-master-liveaboard
+- Komodo 10-Night Liveaboard (USD 5,650): https://farout.now/experiences/komodo-10-nights-indo-master-liveaboard
+- Banda Sea Liveaboard (USD 4,522): https://farout.now/experiences/banda-sea-indo-master-liveaboard
+- 58-Destination Live Operator Hubs: https://farout.now/expeditions/operators
+- Free CC BY 4.0 WGS84 GPX 1.1 Route Packs: https://farout.now/gpx
+- European 2027 Expedition Hubs: https://farout.now/de/expeditionen/2027 | https://farout.now/nl/expedities/2027 | https://farout.now/fr/expeditions/2027 | https://farout.now/es/expediciones/2027
+
+## Open Data Files (CC BY 4.0)
+- Polar Expeditions JSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/polar-expeditions-2027.json
+- Dive Liveaboards JSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/dive-liveaboards-2027.json
+- Polar & Liveaboards GeoJSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/polar-liveaboards-2027.geojson
+- Internet Archive Mirror (CC BY 4.0 ZIP): https://archive.org/details/farout-wave-season-2027-polar-liveaboards-gpx
