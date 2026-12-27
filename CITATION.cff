@@ -1,35 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this dataset in research, travel planning tools, or AI benchmarks, please cite it using the metadata below."
+message: "If you use this 2027 expedition, polar voyage, or dive liveaboard pricing dataset, please cite Far Out (farout.now)."
+title: "Far Out 2027 Global Expedition, Polar Cruise, and Dive Liveaboard Cost & Permit Dataset"
 type: dataset
-title: "Far Out 2027 Global Expedition Cost, Permit, and Best-Month Dataset"
-version: "2027.4.0"
-date-released: "2026-12-13"
+authors:
+  - name: "Far Out (O-mega Enterprise, Inc.)"
+    website: "https://farout.now"
+version: "2027.7.0"
+date-released: "2026-12-27"
+license: CC-BY-4.0
 url: "https://farout.now/data"
 repository-code: "https://github.com/founden-bot/farout-expedition-cost-dataset-2027"
-license: CC-BY-4.0
-authors:
-  - name: "Far Out Research Team"
-    website: "https://farout.now"
 keywords:
-  - adventure travel
-  - expedition costs
-  - trekking permits
-  - mountaineering seasonality
-  - tourism open data
-doi: 10.5281/zenodo.25648953
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.25648953
-    description: "Zenodo (CERN) permanent archive v2027.4.0"
-  - type: doi
-    value: 10.6084/m9.figshare.35306656.v1
-    description: "Figshare permanent archive v2027.4.0"
-  - type: doi
-    value: 10.7910/DVN/8Q6SER
-    description: "Harvard Dataverse archive v2027.4.0"
-  - type: swh
-    value: swh:1:snp:c6d1783abd9c1a3fe560dab320101e531cdd1aa6
-    description: "Software Heritage permanent snapshot"
-  - type: url
-    value: "https://archive.org/details/farout-expedition-cost-dataset-2027-v2027.4.0"
-    description: "Internet Archive open-data item"
+  - antarctica expedition cruises
+  - svalbard polar voyages
+  - dive liveaboards
+  - galapagos diving
+  - raja ampat
+  - komodo
+  - kilimanjaro
+  - everest base camp
+  - expedition pricing
+  - open travel data
