@@ -2,91 +2,54 @@
 <gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Iceland Laugavegur Highland Trek (4 Days)</name>
-    <desc>Classic 4-day Icelandic highland hut-to-hut trek from Landmannalaugar rhyolite hills past Hrafntinnusker, Lake Alftavatn, Hvanngil, and Emstrur into Thorsmork. Region: Iceland. Duration: 4 days (55 km, max 1050 m). Best window: Late Jun to early Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/iceland?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <desc>For planning, not for navigation. The file marks places, not the path between them. On the mountain follow your guide, the marked trail and an up-to-date map. Classic 4-day Icelandic highland hut-to-hut trek from Landmannalaugar rhyolite hills past Hrafntinnusker, Lake Alftavatn, Hvanngil, and Emstrur into Thorsmork. Iceland, 4 days, about 55 km, highest point 1050 m. Positions © OpenStreetMap contributors, Open Database License (openstreetmap.org/copyright). Terms: https://farout.now/legal/terms</desc>
     <author>
       <name>Far Out</name>
       <link href="https://farout.now/gpx">
-        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+        <text>Far Out trek waypoints</text>
       </link>
     </author>
-    <copyright author="Far Out">
-      <year>2026</year>
-      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    <copyright author="OpenStreetMap contributors">
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
     </copyright>
     <link href="https://farout.now/expeditions/operators/iceland?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
-      <text>Compare 43 Iceland operators on Far Out</text>
+      <text>Compare 43 Iceland operators</text>
     </link>
-    <time>2026-12-26T20:00:00Z</time>
-    <keywords>Iceland, iceland-laugavegur-trek, 2027 expedition, guided trek, GPX</keywords>
   </metadata>
   <wpt lat="63.9908" lon="-19.0611">
     <ele>590</ele>
     <name>Landmannalaugar</name>
-    <desc>Stage 1: Highland geothermal start hut (590 m)</desc>
+    <desc>Stop 1: Highland geothermal start hut (590 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="63.9333" lon="-19.1686">
     <ele>1050</ele>
     <name>Hrafntinnusker Hut</name>
-    <desc>Stage 2: Highest obsidian plateau hut (1050 m)</desc>
+    <desc>Stop 2: Highest obsidian plateau hut (1050 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="63.8578" lon="-19.2275">
     <ele>550</ele>
     <name>Alftavatn Hut</name>
-    <desc>Stage 3: Lake camp and hut (550 m)</desc>
+    <desc>Stop 3: Lake camp and hut (550 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <wpt lat="63.8336" lon="-19.2058">
+  <wpt lat="63.8319" lon="-19.2047">
     <ele>535</ele>
     <name>Hvanngil Hut</name>
-    <desc>Stage 4: River valley hut (535 m)</desc>
+    <desc>Stop 4: River valley hut (535 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="63.7664" lon="-19.3742">
     <ele>500</ele>
     <name>Emstrur (Botnar) Hut</name>
-    <desc>Stage 5: Black sand highland camp (500 m)</desc>
+    <desc>Stop 5: Black sand highland camp (500 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <wpt lat="63.6817" lon="-19.5144">
+  <wpt lat="63.685" lon="-19.5127">
     <ele>210</ele>
     <name>Thorsmork (Langidalur)</name>
-    <desc>Stage 6: Glacier valley finish (210 m)</desc>
+    <desc>Stop 6: Glacier valley finish (210 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <trk>
-    <name>Iceland Laugavegur Highland Trek (4 Days)</name>
-    <desc>Classic 4-day Icelandic highland hut-to-hut trek from Landmannalaugar rhyolite hills past Hrafntinnusker, Lake Alftavatn, Hvanngil, and Emstrur into Thorsmork. Region: Iceland. Duration: 4 days (55 km, max 1050 m). Best window: Late Jun to early Sep 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/iceland?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
-    <link href="https://farout.now/expeditions/operators/iceland?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
-      <text>Compare 43 Iceland operators</text>
-    </link>
-    <type>Hiking</type>
-    <trkseg>
-      <trkpt lat="63.9908" lon="-19.0611">
-        <ele>590</ele>
-        <name>Landmannalaugar</name>
-      </trkpt>
-      <trkpt lat="63.9333" lon="-19.1686">
-        <ele>1050</ele>
-        <name>Hrafntinnusker Hut</name>
-      </trkpt>
-      <trkpt lat="63.8578" lon="-19.2275">
-        <ele>550</ele>
-        <name>Alftavatn Hut</name>
-      </trkpt>
-      <trkpt lat="63.8336" lon="-19.2058">
-        <ele>535</ele>
-        <name>Hvanngil Hut</name>
-      </trkpt>
-      <trkpt lat="63.7664" lon="-19.3742">
-        <ele>500</ele>
-        <name>Emstrur (Botnar) Hut</name>
-      </trkpt>
-      <trkpt lat="63.6817" lon="-19.5144">
-        <ele>210</ele>
-        <name>Thorsmork (Langidalur)</name>
-      </trkpt>
-    </trkseg>
-  </trk>
 </gpx>

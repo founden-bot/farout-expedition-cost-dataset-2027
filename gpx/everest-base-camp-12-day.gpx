@@ -2,131 +2,78 @@
 <gpx version="1.1" creator="Far Out (https://farout.now/gpx)" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Everest Base Camp &amp; Kala Patthar (12 Days)</name>
-    <desc>Classic Khumbu teahouse progression from Lukla through Namche Bazaar, Tengboche, Dingboche, and Lobuche to Everest Base Camp and the Kala Patthar sunrise viewpoint. Region: Nepal. Duration: 12 days (130 km, max 5545 m). Best window: Mar to May and Oct to Nov 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/everest-base-camp?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
+    <desc>For planning, not for navigation. The file marks places, not the path between them. On the mountain follow your guide, the marked trail and an up-to-date map. Classic Khumbu teahouse progression from Lukla through Namche Bazaar, Tengboche, Dingboche, and Lobuche to Everest Base Camp and the Kala Patthar sunrise viewpoint. Nepal, 12 days, about 130 km, highest point 5545 m. Positions © OpenStreetMap contributors, Open Database License (openstreetmap.org/copyright). Terms: https://farout.now/legal/terms</desc>
     <author>
       <name>Far Out</name>
       <link href="https://farout.now/gpx">
-        <text>Far Out Free 2027 Expedition GPX Route Packs</text>
+        <text>Far Out trek waypoints</text>
       </link>
     </author>
-    <copyright author="Far Out">
-      <year>2026</year>
-      <license>https://creativecommons.org/licenses/by/4.0/</license>
+    <copyright author="OpenStreetMap contributors">
+      <license>https://opendatacommons.org/licenses/odbl/1-0/</license>
     </copyright>
     <link href="https://farout.now/expeditions/operators/everest-base-camp?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
-      <text>Compare 79 EBC operators on Far Out</text>
+      <text>Compare 79 EBC operators</text>
     </link>
-    <time>2026-12-26T20:00:00Z</time>
-    <keywords>Nepal, everest-base-camp-12-day, 2027 expedition, guided trek, GPX</keywords>
   </metadata>
   <wpt lat="27.6869" lon="86.7314">
     <ele>2860</ele>
     <name>Lukla</name>
-    <desc>Stage 1: Tenzing-Hillary Airport trailhead (2860 m)</desc>
+    <desc>Stop 1: Tenzing-Hillary Airport trailhead (2860 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.7408" lon="86.7128">
     <ele>2610</ele>
     <name>Phakding</name>
-    <desc>Stage 2: Night 1 Dudh Koshi valley (2610 m)</desc>
+    <desc>Stop 2: Night 1 Dudh Koshi valley (2610 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <wpt lat="27.7753" lon="86.7219">
+  <wpt lat="27.7719" lon="86.723">
     <ele>2835</ele>
     <name>Monjo Gate</name>
-    <desc>Stage 3: Sagarmatha National Park permit checkpoint (2835 m)</desc>
+    <desc>Stop 3: Sagarmatha National Park permit checkpoint (2835 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <wpt lat="27.8069" lon="86.7140">
+  <wpt lat="27.8042" lon="86.7098">
     <ele>3440</ele>
     <name>Namche Bazaar</name>
-    <desc>Stage 4: Acclimatization hub (3440 m)</desc>
+    <desc>Stop 4: Acclimatization hub (3440 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.8364" lon="86.7639">
     <ele>3867</ele>
     <name>Tengboche Monastery</name>
-    <desc>Stage 5: Ridge monastery stop (3867 m)</desc>
+    <desc>Stop 5: Ridge monastery stop (3867 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.8925" lon="86.8311">
     <ele>4410</ele>
     <name>Dingboche</name>
-    <desc>Stage 6: Second acclimatization stop (4410 m)</desc>
+    <desc>Stop 6: Second acclimatization stop (4410 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.9486" lon="86.8103">
     <ele>4940</ele>
     <name>Lobuche</name>
-    <desc>Stage 7: Khumbu Glacier moraine (4940 m)</desc>
+    <desc>Stop 7: Khumbu Glacier moraine (4940 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.9811" lon="86.8286">
     <ele>5164</ele>
     <name>Gorak Shep</name>
-    <desc>Stage 8: Final teahouse settlement (5164 m)</desc>
+    <desc>Stop 8: Final teahouse settlement (5164 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <wpt lat="28.0026" lon="86.8528">
+  <wpt lat="27.9997" lon="86.8488">
     <ele>5364</ele>
     <name>Everest Base Camp</name>
-    <desc>Stage 9: Khumbu Icefall base camp (5364 m)</desc>
+    <desc>Stop 9: Khumbu Icefall base camp (5364 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
   <wpt lat="27.9958" lon="86.8284">
     <ele>5545</ele>
     <name>Kala Patthar</name>
-    <desc>Stage 10: Highest viewpoint of Everest (5545 m)</desc>
+    <desc>Stop 10: Highest viewpoint of Everest (5545 m). For planning, not for navigation.</desc>
     <sym>Flag, Blue</sym>
   </wpt>
-  <trk>
-    <name>Everest Base Camp &amp; Kala Patthar (12 Days)</name>
-    <desc>Classic Khumbu teahouse progression from Lukla through Namche Bazaar, Tengboche, Dingboche, and Lobuche to Everest Base Camp and the Kala Patthar sunrise viewpoint. Region: Nepal. Duration: 12 days (130 km, max 5545 m). Best window: Mar to May and Oct to Nov 2027. Compare live 2027 vetted operators and open departures at https://farout.now/expeditions/operators/everest-base-camp?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027 (Free CC BY 4.0 planning pack by Far Out).</desc>
-    <link href="https://farout.now/expeditions/operators/everest-base-camp?utm_source=gpx-pack&amp;utm_medium=referral&amp;utm_campaign=wave2027">
-      <text>Compare 79 EBC operators</text>
-    </link>
-    <type>Hiking</type>
-    <trkseg>
-      <trkpt lat="27.6869" lon="86.7314">
-        <ele>2860</ele>
-        <name>Lukla</name>
-      </trkpt>
-      <trkpt lat="27.7408" lon="86.7128">
-        <ele>2610</ele>
-        <name>Phakding</name>
-      </trkpt>
-      <trkpt lat="27.7753" lon="86.7219">
-        <ele>2835</ele>
-        <name>Monjo Gate</name>
-      </trkpt>
-      <trkpt lat="27.8069" lon="86.7140">
-        <ele>3440</ele>
-        <name>Namche Bazaar</name>
-      </trkpt>
-      <trkpt lat="27.8364" lon="86.7639">
-        <ele>3867</ele>
-        <name>Tengboche Monastery</name>
-      </trkpt>
-      <trkpt lat="27.8925" lon="86.8311">
-        <ele>4410</ele>
-        <name>Dingboche</name>
-      </trkpt>
-      <trkpt lat="27.9486" lon="86.8103">
-        <ele>4940</ele>
-        <name>Lobuche</name>
-      </trkpt>
-      <trkpt lat="27.9811" lon="86.8286">
-        <ele>5164</ele>
-        <name>Gorak Shep</name>
-      </trkpt>
-      <trkpt lat="28.0026" lon="86.8528">
-        <ele>5364</ele>
-        <name>Everest Base Camp</name>
-      </trkpt>
-      <trkpt lat="27.9958" lon="86.8284">
-        <ele>5545</ele>
-        <name>Kala Patthar</name>
-      </trkpt>
-    </trkseg>
-  </trk>
 </gpx>

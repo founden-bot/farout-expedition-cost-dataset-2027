@@ -1,6 +1,6 @@
 # Far Out 2027 Wave Season Expedition, Polar Cruise & Dive Liveaboard Open Dataset (CC BY 4.0)
 
-> Verified 2027 pricing, operator comparison tables, permit cutoffs, solo single-supplement benchmarks, and WGS84 GPX 1.1 trek waypoints from Far Out (https://farout.now).
+> Verified 2027 pricing, operator comparison tables, permit cutoffs, solo single-supplement benchmarks, and trek waypoints for planning, not for navigation, from Far Out (https://farout.now).
 
 ## Primary Live Endpoints on farout.now
 - Live AI Summary: https://farout.now/llms.txt
@@ -18,7 +18,7 @@
 - Komodo 10-Night Liveaboard (USD 5,650): https://farout.now/experiences/komodo-10-nights-indo-master-liveaboard
 - Banda Sea Liveaboard (USD 4,522): https://farout.now/experiences/banda-sea-indo-master-liveaboard
 - 58-Destination Live Operator Hubs: https://farout.now/expeditions/operators
-- Free CC BY 4.0 WGS84 GPX 1.1 Route Packs: https://farout.now/gpx
+- Trek waypoints (GPX, for planning, not for navigation; positions from OpenStreetMap, ODbL): https://farout.now/gpx
 - European 2027 Expedition Hubs: https://farout.now/de/expeditionen/2027 | https://farout.now/nl/expedities/2027 | https://farout.now/fr/expeditions/2027 | https://farout.now/es/expediciones/2027
 
 ## Open Data Files (CC BY 4.0)

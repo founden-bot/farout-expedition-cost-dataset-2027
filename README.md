@@ -112,8 +112,8 @@ Released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. P
 
 ## Free 2027 Expedition GPX Route Packs & 58-Destination Operator Index (Added Dec 2026)
 
-- **Interactive GPX Hub**: [farout.now/gpx](https://farout.now/gpx?utm_source=github&utm_medium=referral&utm_campaign=wave2027-gpx) (8 verified WGS84 GPX 1.1 camp, pass, and refugio waypoint files under CC BY 4.0) and [GitHub Pages GPX Directory](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/gpx.html).
-- **Included GPX 1.1 Files (`gpx/`)**: Kilimanjaro Lemosho (8d), Everest Base Camp (12d), Annapurna Circuit (12-14d), Classic Inca Trail (4d), Patagonia Torres del Paine W-Trek (5d), Tour du Mont Blanc (10-11d), Dolomites Alta Via 1 (9-10d), and Iceland Laugavegur (4d).
+- **Interactive GPX Hub**: [farout.now/gpx](https://farout.now/gpx?utm_source=github&utm_medium=referral&utm_campaign=wave2027-gpx) (waypoints of 8 treks: camps, passes and huts, for planning, not for navigation; corrected 29 December 2026, see [gpx/README.md](gpx/README.md)) and [GitHub Pages GPX Directory](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/gpx.html).
+- **Included GPX 1.1 Files (`gpx/`, positions © OpenStreetMap contributors, ODbL)**: Kilimanjaro Lemosho (8d), Everest Base Camp (12d), Annapurna Circuit (12-14d), Classic Inca Trail (4d), Patagonia Torres del Paine W-Trek (5d), Tour du Mont Blanc (10-11d), Dolomites Alta Via 1 (9-10d), and Iceland Laugavegur (4d).
 - **58-Destination Operator Comparison Index**: [data/operator-hubs-2027.csv](data/operator-hubs-2027.csv) · [data/operator-hubs-2027.json](data/operator-hubs-2027.json) · [Live Directory on Far Out](https://farout.now/expeditions/operators?utm_source=github&utm_medium=referral&utm_campaign=wave2027-gpx).
 
 ## January 2027 Seasonal Peak Index, Live Forecasts & Group Rebooking (v2027.37)
