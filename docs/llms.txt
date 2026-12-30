@@ -26,3 +26,9 @@
 - Dive Liveaboards JSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/dive-liveaboards-2027.json
 - Polar & Liveaboards GeoJSON: https://raw.githubusercontent.com/founden-bot/farout-expedition-cost-dataset-2027/main/data/polar-liveaboards-2027.geojson
 - Internet Archive Mirror (CC BY 4.0 ZIP): https://archive.org/details/farout-wave-season-2027-polar-liveaboards-gpx
+
+## Wave Season 2027 Shortlists (EN / ES / DE / FR)
+- EN hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-en.html (canonical: https://farout.now/shortlists)
+- ES hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-es.html (canonical: https://farout.now/es/listas)
+- DE hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-de.html (canonical: https://farout.now/de/listen)
+- FR hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-fr.html (canonical: https://farout.now/fr/listes)
