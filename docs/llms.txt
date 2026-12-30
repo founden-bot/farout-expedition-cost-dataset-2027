@@ -32,3 +32,8 @@
 - ES hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-es.html (canonical: https://farout.now/es/listas)
 - DE hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-de.html (canonical: https://farout.now/de/listen)
 - FR hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-fr.html (canonical: https://farout.now/fr/listes)
+
+## Multilingual Wave Season 2027 Guides (Jan-Mar 2027)
+- German (DE): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-de.html | Live: https://farout.now/de/auswahl | 2027 Hub: https://farout.now/de/expeditionen/2027
+- French (FR): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-fr.html | Live: https://farout.now/fr/selections | 2027 Hub: https://farout.now/fr/expeditions/2027
+- Spanish (ES): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-es.html | Live: https://farout.now/es/listas | 2027 Hub: https://farout.now/es/expediciones/2027
