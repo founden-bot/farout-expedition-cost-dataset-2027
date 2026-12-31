@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "far-out": {
+      "type": "http",
+      "url": "https://farout.now/mcp?source=cursor"
+    }
+  }
+}
