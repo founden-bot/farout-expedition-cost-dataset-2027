@@ -1,0 +1,31 @@
+{
+  "name": "far-out",
+  "displayName": "Far Out",
+  "version": "2.0.0",
+  "description": "Compare verified real-world adventure experiences, 2027 expedition departures, multi-operator treks, and 32 cruise port shore excursions with live prices, open dates, mandatory fees, and canonical Far Out comparison links. Read-only, keyless.",
+  "author": {
+    "name": "O-mega Enterprise, Inc.",
+    "email": "hello@farout.now"
+  },
+  "homepage": "https://farout.now/mcp-server",
+  "repository": "https://github.com/founden-bot/farout-expedition-cost-dataset-2027",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "adventures",
+    "expeditions",
+    "trekking",
+    "kilimanjaro",
+    "everest",
+    "patagonia",
+    "safari",
+    "cruise-ports",
+    "shore-excursions",
+    "price-comparison",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
