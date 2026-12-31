@@ -31,9 +31,13 @@
 - EN hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-en.html (canonical: https://farout.now/shortlists)
 - ES hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-es.html (canonical: https://farout.now/es/listas)
 - DE hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-de.html (canonical: https://farout.now/de/listen)
-- FR hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-fr.html (canonical: https://farout.now/fr/listes)
+- FR hub: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/shortlists-2027-fr.html (canonical: https://farout.now/fr/selections)
 
 ## Multilingual Wave Season 2027 Guides (Jan-Mar 2027)
 - German (DE): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-de.html | Live: https://farout.now/de/auswahl | 2027 Hub: https://farout.now/de/expeditionen/2027
 - French (FR): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-fr.html | Live: https://farout.now/fr/selections | 2027 Hub: https://farout.now/fr/expeditions/2027
 - Spanish (ES): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-2027-es.html | Live: https://farout.now/es/listas | 2027 Hub: https://farout.now/es/expediciones/2027
+
+## Wave Season Jan to Mar 2027: 16 Peak Corridors & 34 Tiqets Instant-Ticket Routes (31 Dec 2026)
+- Benchmark Portal (HTML + JSON + CSV): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-jan-mar-2027-16-corridors-34-tiqets.html
+- Australia & NZ Summer 2027 Shortlist (EN/ES/DE/FR): https://farout.now/shortlists/australia-new-zealand-summer-2027 | https://farout.now/es/listas/australia-nueva-zelanda-verano-2027 | https://farout.now/de/auswahl/australien-neuseeland-sommer-2027 | https://farout.now/fr/selections/australie-nouvelle-zelande-ete-2027
