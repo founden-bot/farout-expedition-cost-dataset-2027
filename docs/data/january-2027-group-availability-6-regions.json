@@ -1,0 +1,428 @@
+{
+  "dataset": "Far Out January 2027 Group Adventure Availability & Pricing Index (3 to 7 Travelers)",
+  "updated_utc": "2026-12-31",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://farout.now/group-trips?utm_source=github_pages&utm_campaign=jan2027-groups",
+  "regions": {
+    "Norway": [
+      {
+        "slug": "tromso-dog-sledding",
+        "name": "Dog sledding from Troms\u00f8",
+        "url": "https://farout.now/expeditions/tromso-dog-sledding",
+        "operators": 8,
+        "currency": "NOK",
+        "min_pp": 2590,
+        "max_pp": 4000,
+        "group4_min": 10360,
+        "group6_min": 15540,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "tromso-snowmobile-tour",
+        "name": "Snowmobile tours from Troms\u00f8",
+        "url": "https://farout.now/expeditions/tromso-snowmobile-tour",
+        "operators": 5,
+        "currency": "NOK",
+        "min_pp": 2598,
+        "max_pp": 3300,
+        "group4_min": 10392,
+        "group6_min": 15588,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "tromso-northern-lights-8-people-4x4",
+        "name": "Northern lights from Troms\u00f8 with 6 to 8 people in a 4x4",
+        "url": "https://farout.now/expeditions/tromso-northern-lights-8-people-4x4",
+        "operators": 8,
+        "currency": "NOK",
+        "min_pp": 1900,
+        "max_pp": 3270,
+        "group4_min": 7600,
+        "group6_min": 11400,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "tromso-private-northern-lights-chase",
+        "name": "Northern lights from Troms\u00f8 with a minivan and guide of your own",
+        "url": "https://farout.now/expeditions/tromso-private-northern-lights-chase",
+        "operators": 4,
+        "currency": "NOK",
+        "min_pp": 5495,
+        "max_pp": 9250,
+        "group4_min": 21980,
+        "group6_min": 32970,
+        "max_per_booking": 8
+      },
+      {
+        "slug": "tromso-orca-safari-small-boat",
+        "name": "Orca safaris from Troms\u00f8, Skjerv\u00f8y and Alta",
+        "url": "https://farout.now/expeditions/tromso-orca-safari-small-boat",
+        "operators": 3,
+        "currency": "NOK",
+        "min_pp": 2500,
+        "max_pp": 3200,
+        "group4_min": 10000,
+        "group6_min": 15000,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "lofoten-trollfjord-sea-eagle-safari-svolvaer",
+        "name": "Lofoten Trollfjord and sea eagle boat safari from Svolvaer",
+        "url": "https://farout.now/expeditions/lofoten-trollfjord-sea-eagle-safari-svolvaer",
+        "operators": 4,
+        "currency": "NOK",
+        "min_pp": 1195,
+        "max_pp": 1490,
+        "group4_min": 4780,
+        "group6_min": 7170,
+        "max_per_booking": 24
+      }
+    ],
+    "Iceland": [
+      {
+        "slug": "golden-circle-snowmobile-tour-from-reykjavik",
+        "name": "Golden Circle and snowmobiling on Langj\u00f6kull from Reykjav\u00edk",
+        "url": "https://farout.now/expeditions/golden-circle-snowmobile-tour-from-reykjavik",
+        "operators": 5,
+        "currency": "EUR",
+        "min_pp": 299,
+        "max_pp": 380,
+        "group4_min": 1196,
+        "group6_min": 1794,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "katla-ice-cave-tour-from-reykjavik",
+        "name": "Katla ice cave day tours from Reykjav\u00edk",
+        "url": "https://farout.now/expeditions/katla-ice-cave-tour-from-reykjavik",
+        "operators": 5,
+        "currency": "EUR",
+        "min_pp": 250,
+        "max_pp": 565,
+        "group4_min": 1000,
+        "group6_min": 1500,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "katla-ice-cave-tour-vik",
+        "name": "Katla ice cave tours from V\u00edk",
+        "url": "https://farout.now/expeditions/katla-ice-cave-tour-vik",
+        "operators": 6,
+        "currency": "EUR",
+        "min_pp": 158,
+        "max_pp": 260,
+        "group4_min": 632,
+        "group6_min": 948,
+        "max_per_booking": 24
+      },
+      {
+        "slug": "vatnajokull-ice-cave-tour",
+        "name": "Ice cave tours in Vatnaj\u00f6kull",
+        "url": "https://farout.now/expeditions/vatnajokull-ice-cave-tour",
+        "operators": 13,
+        "currency": "USD",
+        "min_pp": 157,
+        "max_pp": 275,
+        "group4_min": 628,
+        "group6_min": 942,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "vatnajokull-ice-cave-2-day-tour-from-reykjavik",
+        "name": "2-day ice cave tours from Reykjav\u00edk",
+        "url": "https://farout.now/expeditions/vatnajokull-ice-cave-2-day-tour-from-reykjavik",
+        "operators": 5,
+        "currency": "USD",
+        "min_pp": 637,
+        "max_pp": 736,
+        "group4_min": 2548,
+        "group6_min": 3822,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "reykjavik-private-northern-lights-tour",
+        "name": "Northern lights from Reykjavik with a guide and jeep of your own",
+        "url": "https://farout.now/expeditions/reykjavik-private-northern-lights-tour",
+        "operators": 4,
+        "currency": "EUR",
+        "min_pp": 732,
+        "max_pp": 750,
+        "group4_min": 2928,
+        "group6_min": 4392,
+        "max_per_booking": 15
+      }
+    ],
+    "Alps": [
+      {
+        "slug": "interlaken-paragliding-tandem-flight",
+        "name": "Tandem paragliding in Interlaken",
+        "url": "https://farout.now/expeditions/interlaken-paragliding-tandem-flight",
+        "operators": 6,
+        "currency": "CHF",
+        "min_pp": 190,
+        "max_pp": 249,
+        "group4_min": 760,
+        "group6_min": 1140,
+        "max_per_booking": 14
+      },
+      {
+        "slug": "zermatt-paragliding-tandem-flight",
+        "name": "Tandem paragliding in Zermatt",
+        "url": "https://farout.now/expeditions/zermatt-paragliding-tandem-flight",
+        "operators": 5,
+        "currency": "CHF",
+        "min_pp": 240,
+        "max_pp": 340,
+        "group4_min": 960,
+        "group6_min": 1440,
+        "max_per_booking": 6
+      },
+      {
+        "slug": "chamonix-paragliding-tandem-flight",
+        "name": "Tandem paragliding in Chamonix",
+        "url": "https://farout.now/expeditions/chamonix-paragliding-tandem-flight",
+        "operators": 8,
+        "currency": "EUR",
+        "min_pp": 140,
+        "max_pp": 189,
+        "group4_min": 560,
+        "group6_min": 840,
+        "max_per_booking": 20
+      },
+      {
+        "slug": "innsbruck-stubai-paragliding-tandem-flight",
+        "name": "Tandem paragliding near Innsbruck, in the Stubai valley",
+        "url": "https://farout.now/expeditions/innsbruck-stubai-paragliding-tandem-flight",
+        "operators": 6,
+        "currency": "EUR",
+        "min_pp": 115,
+        "max_pp": 150,
+        "group4_min": 460,
+        "group6_min": 690,
+        "max_per_booking": 5
+      }
+    ],
+    "New Zealand": [
+      {
+        "slug": "milford-sound-flight-from-queenstown",
+        "name": "Flight from Queenstown to Milford Sound",
+        "url": "https://farout.now/expeditions/milford-sound-flight-from-queenstown",
+        "operators": 10,
+        "currency": "NZD",
+        "min_pp": 559,
+        "max_pp": 995,
+        "group4_min": 2236,
+        "group6_min": 3354,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "milford-sound-helicopter-from-queenstown",
+        "name": "Fly to Milford Sound by helicopter and land high in the mountains",
+        "url": "https://farout.now/expeditions/milford-sound-helicopter-from-queenstown",
+        "operators": 3,
+        "currency": "NZD",
+        "min_pp": 1431,
+        "max_pp": 2145,
+        "group4_min": 5724,
+        "group6_min": 8586,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "franz-josef-fox-glacier-heli-hike",
+        "name": "Glacier heli-hikes on Franz Josef and Fox Glacier",
+        "url": "https://farout.now/expeditions/franz-josef-fox-glacier-heli-hike",
+        "operators": 2,
+        "currency": "NZD",
+        "min_pp": 871,
+        "max_pp": 922,
+        "group4_min": 3484,
+        "group6_min": 5226,
+        "max_per_booking": 11
+      },
+      {
+        "slug": "glacier-heli-hike-from-queenstown",
+        "name": "Glacier heli-hikes from Queenstown",
+        "url": "https://farout.now/expeditions/glacier-heli-hike-from-queenstown",
+        "operators": 3,
+        "currency": "NZD",
+        "min_pp": 1274,
+        "max_pp": 2149,
+        "group4_min": 5096,
+        "group6_min": 7644,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "tasman-glacier-heli-hike-mount-cook",
+        "name": "Tasman Glacier heli-hikes at Aoraki/Mount Cook",
+        "url": "https://farout.now/expeditions/tasman-glacier-heli-hike-mount-cook",
+        "operators": 2,
+        "currency": "NZD",
+        "min_pp": 1021,
+        "max_pp": 1021,
+        "group4_min": 4084,
+        "group6_min": 6126,
+        "max_per_booking": 11
+      },
+      {
+        "slug": "tongariro-alpine-crossing",
+        "name": "Tongariro Alpine Crossing shuttles and guided walk",
+        "url": "https://farout.now/expeditions/tongariro-alpine-crossing",
+        "operators": 8,
+        "currency": "NZD",
+        "min_pp": 60,
+        "max_pp": 450,
+        "group4_min": 240,
+        "group6_min": 360,
+        "max_per_booking": 30
+      }
+    ],
+    "Patagonia": [
+      {
+        "slug": "perito-moreno-minitrekking-el-calafate",
+        "name": "Perito Moreno Minitrekking from El Calafate",
+        "url": "https://farout.now/expeditions/perito-moreno-minitrekking-el-calafate",
+        "operators": 9,
+        "currency": "USD",
+        "min_pp": 436,
+        "max_pp": 555,
+        "group4_min": 1744,
+        "group6_min": 2616,
+        "max_per_booking": 20
+      },
+      {
+        "slug": "perito-moreno-big-ice-el-calafate",
+        "name": "Perito Moreno Big Ice from El Calafate",
+        "url": "https://farout.now/expeditions/perito-moreno-big-ice-el-calafate",
+        "operators": 4,
+        "currency": "USD",
+        "min_pp": 490,
+        "max_pp": 620,
+        "group4_min": 1960,
+        "group6_min": 2940,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "base-torres-day-hike-puerto-natales",
+        "name": "The Base Torres day hike from Puerto Natales",
+        "url": "https://farout.now/expeditions/base-torres-day-hike-puerto-natales",
+        "operators": 8,
+        "currency": "USD",
+        "min_pp": 90,
+        "max_pp": 163,
+        "group4_min": 360,
+        "group6_min": 540,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "laguna-esmeralda-trek-ushuaia",
+        "name": "Laguna Esmeralda trek from Ushuaia",
+        "url": "https://farout.now/expeditions/laguna-esmeralda-trek-ushuaia",
+        "operators": 10,
+        "currency": "USD",
+        "min_pp": 95,
+        "max_pp": 191,
+        "group4_min": 380,
+        "group6_min": 570,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "walk-with-penguins-martillo-island-ushuaia",
+        "name": "Walk with penguins on Martillo Island, from Ushuaia",
+        "url": "https://farout.now/expeditions/walk-with-penguins-martillo-island-ushuaia",
+        "operators": 3,
+        "currency": "USD",
+        "min_pp": 459,
+        "max_pp": 540,
+        "group4_min": 1836,
+        "group6_min": 2754,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "grey-glacier-navigation-torres-del-paine",
+        "name": "Grey Glacier navigation boat in Torres del Paine",
+        "url": "https://farout.now/expeditions/grey-glacier-navigation-torres-del-paine",
+        "operators": 3,
+        "currency": "USD",
+        "min_pp": 179,
+        "max_pp": 238,
+        "group4_min": 716,
+        "group6_min": 1074,
+        "max_per_booking": 30
+      }
+    ],
+    "Australia": [
+      {
+        "slug": "great-barrier-reef-snorkel-day-from-cairns",
+        "name": "Snorkel day on the Great Barrier Reef from Cairns",
+        "url": "https://farout.now/expeditions/great-barrier-reef-snorkel-day-from-cairns",
+        "operators": 8,
+        "currency": "AUD",
+        "min_pp": 255,
+        "max_pp": 307,
+        "group4_min": 1020,
+        "group6_min": 1530,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "great-barrier-reef-intro-dive-cairns",
+        "name": "First scuba dive on the Great Barrier Reef from Cairns",
+        "url": "https://farout.now/expeditions/great-barrier-reef-intro-dive-cairns",
+        "operators": 8,
+        "currency": "AUD",
+        "min_pp": 285,
+        "max_pp": 463,
+        "group4_min": 1140,
+        "group6_min": 1710,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "whitehaven-beach-fast-boat-snorkel-airlie-beach",
+        "name": "Whitehaven Beach by fast boat from Airlie Beach",
+        "url": "https://farout.now/expeditions/whitehaven-beach-fast-boat-snorkel-airlie-beach",
+        "operators": 4,
+        "currency": "AUD",
+        "min_pp": 249,
+        "max_pp": 269,
+        "group4_min": 996,
+        "group6_min": 1494,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "heart-reef-scenic-flight-airlie-beach",
+        "name": "Fly over Heart Reef and Whitehaven Beach from Airlie Beach",
+        "url": "https://farout.now/expeditions/heart-reef-scenic-flight-airlie-beach",
+        "operators": 3,
+        "currency": "AUD",
+        "min_pp": 339,
+        "max_pp": 565,
+        "group4_min": 1356,
+        "group6_min": 2034,
+        "max_per_booking": 15
+      },
+      {
+        "slug": "kgari-fraser-island-tag-along-3-day",
+        "name": "K'gari (Fraser Island) by 4WD convoy, 2 or 3 days",
+        "url": "https://farout.now/expeditions/kgari-fraser-island-tag-along-3-day",
+        "operators": 6,
+        "currency": "AUD",
+        "min_pp": 589,
+        "max_pp": 820,
+        "group4_min": 2356,
+        "group6_min": 3534,
+        "max_per_booking": 30
+      },
+      {
+        "slug": "uluru-kings-canyon-camping-safari-3-day",
+        "name": "Uluru, Kata Tjuta and Kings Canyon, 3-day camping safari",
+        "url": "https://farout.now/expeditions/uluru-kings-canyon-camping-safari-3-day",
+        "operators": 7,
+        "currency": "AUD",
+        "min_pp": 995,
+        "max_pp": 1195,
+        "group4_min": 3980,
+        "group6_min": 5970,
+        "max_per_booking": 23
+      }
+    ]
+  }
+}
