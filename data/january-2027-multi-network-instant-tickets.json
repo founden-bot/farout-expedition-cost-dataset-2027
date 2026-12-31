@@ -1,0 +1,226 @@
+{
+  "dataset": "Far Out January 1-15 2027 Multi-Network Group Availability & Instant-Ticket Index",
+  "verified_at": "2026-12-31T11:30:00Z",
+  "license": "CC-BY-4.0",
+  "source": "https://farout.now/expeditions",
+  "networks": [
+    "Viator",
+    "GetYourGuide",
+    "Tiqets",
+    "TourRadar",
+    "Nomades",
+    "Guide to Iceland",
+    "Arctic Adventures",
+    "Iceland Highlights"
+  ],
+  "exact_instant_ticket_routes": [
+    {
+      "slug": "rovaniemi-snowmobile-safari",
+      "region": "Lapland Winter",
+      "country": "Finland",
+      "tiqets_eur_pp": 165.0,
+      "group_4p_eur": 660.0,
+      "url": "https://farout.now/expeditions/rovaniemi-snowmobile-safari?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "icebreaker-cruise-ice-floating-from-rovaniemi",
+      "region": "Lapland Winter",
+      "country": "Finland",
+      "tiqets_eur_pp": 350.0,
+      "group_4p_eur": 1400.0,
+      "url": "https://farout.now/expeditions/icebreaker-cruise-ice-floating-from-rovaniemi?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "rovaniemi-northern-lights-chase",
+      "region": "Lapland Winter",
+      "country": "Finland",
+      "tiqets_eur_pp": 129.0,
+      "group_4p_eur": 516.0,
+      "url": "https://farout.now/expeditions/rovaniemi-northern-lights-chase?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "golden-circle-snowmobile-tour-from-reykjavik",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 283.05,
+      "group_4p_eur": 1132.2,
+      "url": "https://farout.now/expeditions/golden-circle-snowmobile-tour-from-reykjavik?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "katla-ice-cave-tour-from-reykjavik",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 266.54,
+      "group_4p_eur": 1066.16,
+      "url": "https://farout.now/expeditions/katla-ice-cave-tour-from-reykjavik?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "katla-ice-cave-tour-vik",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 176.91,
+      "group_4p_eur": 707.64,
+      "url": "https://farout.now/expeditions/katla-ice-cave-tour-vik?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "reykjavik-northern-lights-small-group-tour",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 103.61,
+      "group_4p_eur": 414.44,
+      "url": "https://farout.now/expeditions/reykjavik-northern-lights-small-group-tour?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "solheimajokull-glacier-hike",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 127.01,
+      "group_4p_eur": 508.04,
+      "url": "https://farout.now/expeditions/solheimajokull-glacier-hike?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "skaftafell-glacier-hike",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 101.39,
+      "group_4p_eur": 405.56,
+      "url": "https://farout.now/expeditions/skaftafell-glacier-hike?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "reykjavik-whale-watching-tour",
+      "region": "Iceland Winter",
+      "country": "Iceland",
+      "tiqets_eur_pp": 96.21,
+      "group_4p_eur": 384.84,
+      "url": "https://farout.now/expeditions/reykjavik-whale-watching-tour?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "interlaken-paragliding-tandem-flight",
+      "region": "Swiss Alps Winter",
+      "country": "Switzerland",
+      "tiqets_eur_pp": 195.0,
+      "group_4p_eur": 780.0,
+      "url": "https://farout.now/expeditions/interlaken-paragliding-tandem-flight?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "great-barrier-reef-snorkel-day-from-cairns",
+      "region": "Australia Summer",
+      "country": "Australia",
+      "tiqets_eur_pp": 168.47,
+      "group_4p_eur": 673.88,
+      "url": "https://farout.now/expeditions/great-barrier-reef-snorkel-day-from-cairns?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "great-barrier-reef-intro-dive-cairns",
+      "region": "Australia Summer",
+      "country": "Australia",
+      "tiqets_eur_pp": 177.05,
+      "group_4p_eur": 708.2,
+      "url": "https://farout.now/expeditions/great-barrier-reef-intro-dive-cairns?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "queenstown-jet-boat",
+      "region": "New Zealand Summer",
+      "country": "New Zealand",
+      "tiqets_eur_pp": 80.15,
+      "group_4p_eur": 320.6,
+      "url": "https://farout.now/expeditions/queenstown-jet-boat?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "aquila-big-five-day-safari-from-cape-town",
+      "region": "South Africa Summer",
+      "country": "South Africa",
+      "tiqets_eur_pp": 220.0,
+      "group_4p_eur": 880.0,
+      "url": "https://farout.now/expeditions/aquila-big-five-day-safari-from-cape-town?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "caminito-del-rey-guided-tour-from-malaga",
+      "region": "Spain Winter Sun",
+      "country": "Spain",
+      "tiqets_eur_pp": 75.0,
+      "group_4p_eur": 300.0,
+      "url": "https://farout.now/expeditions/caminito-del-rey-guided-tour-from-malaga?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "caminito-del-rey-guided-walk-with-ticket",
+      "region": "Spain Winter Sun",
+      "country": "Spain",
+      "tiqets_eur_pp": 29.95,
+      "group_4p_eur": 119.8,
+      "url": "https://farout.now/expeditions/caminito-del-rey-guided-walk-with-ticket?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "tenerife-paragliding-tandem-flight",
+      "region": "Canary Islands",
+      "country": "Spain",
+      "tiqets_eur_pp": 110.0,
+      "group_4p_eur": 440.0,
+      "url": "https://farout.now/expeditions/tenerife-paragliding-tandem-flight?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "tenerife-whale-watching-catamaran",
+      "region": "Canary Islands",
+      "country": "Spain",
+      "tiqets_eur_pp": 47.0,
+      "group_4p_eur": 188.0,
+      "url": "https://farout.now/expeditions/tenerife-whale-watching-catamaran?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "grand-canyon-helicopter-landing-from-las-vegas",
+      "region": "US Southwest",
+      "country": "United States",
+      "tiqets_eur_pp": 565.41,
+      "group_4p_eur": 2261.64,
+      "url": "https://farout.now/expeditions/grand-canyon-helicopter-landing-from-las-vegas?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "everglades-airboat-safari-from-miami",
+      "region": "Florida Winter",
+      "country": "United States",
+      "tiqets_eur_pp": 66.07,
+      "group_4p_eur": 264.28,
+      "url": "https://farout.now/expeditions/everglades-airboat-safari-from-miami?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "kona-manta-ray-night-snorkel",
+      "region": "Hawaii Winter",
+      "country": "United States",
+      "tiqets_eur_pp": 114.14,
+      "group_4p_eur": 456.56,
+      "url": "https://farout.now/expeditions/kona-manta-ray-night-snorkel?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "waikiki-turtle-canyon-snorkel",
+      "region": "Hawaii Winter",
+      "country": "United States",
+      "tiqets_eur_pp": 74.89,
+      "group_4p_eur": 299.56,
+      "url": "https://farout.now/expeditions/waikiki-turtle-canyon-snorkel?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "mauna-kea-summit-sunset-stars-tour",
+      "region": "Hawaii Winter",
+      "country": "United States",
+      "tiqets_eur_pp": 270.94,
+      "group_4p_eur": 1083.76,
+      "url": "https://farout.now/expeditions/mauna-kea-summit-sunset-stars-tour?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "antelope-canyon-x-secret-canyon-tour-page-arizona",
+      "region": "US Southwest",
+      "country": "United States",
+      "tiqets_eur_pp": 76.88,
+      "group_4p_eur": 307.52,
+      "url": "https://farout.now/expeditions/antelope-canyon-x-secret-canyon-tour-page-arizona?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    },
+    {
+      "slug": "phi-phi-islands-speedboat-tour-phuket-krabi",
+      "region": "Thailand High Season",
+      "country": "Thailand",
+      "tiqets_eur_pp": 72.33,
+      "group_4p_eur": 289.32,
+      "url": "https://farout.now/expeditions/phi-phi-islands-speedboat-tour-phuket-krabi?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-tiqets-groups"
+    }
+  ]
+}
