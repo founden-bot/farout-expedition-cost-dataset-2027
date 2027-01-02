@@ -2,8 +2,8 @@
   "profile": "tabular-data-package",
   "name": "farout-expedition-cost-dataset-2027",
   "title": "Far Out 2027 Global Expedition Cost, Permit & Best-Month Dataset",
-  "description": "Verified 2027 reference dataset covering 170 multi-day expedition routes (elevation, distance, permits, operator counts, best months) and 661 global adventure experiences across 92 countries, published by Far Out (https://farout.now) under CC BY 4.0.",
-  "version": "2027.1.0",
+  "description": "Verified January 2027 reference dataset covering 843 expedition routes, 700 curated experiences across 92 countries, 16 official 2027 permit regimes, 10 mandatory evacuation insurance thresholds, and 39 Flagship Big Trips (EN/DE/FR/ES/NL), published by Far Out (https://farout.now) under CC BY 4.0.",
+  "version": "2027.5.0",
   "homepage": "https://farout.now/data",
   "licenses": [
     {
@@ -48,6 +48,20 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Month-by-month global adventure and expedition seasonality index"
+    },
+    {
+      "name": "permits-and-evacuation-limits-2027-csv",
+      "path": "data/2027-permits-and-evacuation-limits.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "2027 official permit fees, authorities, booking cutoffs, uninsured rescue costs and mandatory medevac limits across flagship expedition corridors"
+    },
+    {
+      "name": "permits-and-evacuation-limits-2027-json",
+      "path": "data/2027-permits-and-evacuation-limits.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Structured JSON mirror of 2027 official permit corridors and 10 mandatory evacuation insurance benchmarks"
     }
   ],
   "id": "https://doi.org/10.5281/zenodo.25139925",
