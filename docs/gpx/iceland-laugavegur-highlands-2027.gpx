@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Iceland Laugavegur Highlands 2027 Corridor (Landmannalaugar to Skogar)</name>
+    <desc>Iceland southern highlands geothermal-to-glacier route (Landmannalaugar to Thorsmork and Skogar, open late June to mid-Sept 2027). Live 2027 hut dates and operator comparisons: https://farout.now/expeditions/laugavegur-trek-guided?utm_source=ridewithgps&amp;utm_medium=community&amp;utm_campaign=wave2027_weekend</desc>
+  </metadata>
+  <wpt lat="63.99060" lon="-19.06130"><ele>590</ele><name>Landmannalaugar Hut</name></wpt>
+  <wpt lat="63.93330" lon="-19.16860"><ele>1060</ele><name>Hrafntinnusker Obsidian Ridge</name></wpt>
+  <wpt lat="63.85760" lon="-19.22750"><ele>540</ele><name>Alftavatn Lake</name></wpt>
+  <wpt lat="63.82860" lon="-19.22790"><ele>535</ele><name>Hvanngil</name></wpt>
+  <wpt lat="63.76640" lon="-19.37360"><ele>480</ele><name>Emstrur Botnar</name></wpt>
+  <wpt lat="63.68080" lon="-19.48320"><ele>220</ele><name>Thorsmork Langidalur</name></wpt>
+  <wpt lat="63.63170" lon="-19.44720"><ele>1050</ele><name>Fimmvorduhals Magni & Modi Craters</name></wpt>
+  <wpt lat="63.53200" lon="-19.51130"><ele>30</ele><name>Skogafoss Finish</name></wpt>
+  <trk>
+    <name>Iceland Laugavegur Highlands 2027 Corridor (Landmannalaugar to Skogar)</name>
+    <trkseg>
+      <trkpt lat="63.99060" lon="-19.06130"><ele>590</ele><name>Landmannalaugar Hut</name></trkpt>
+      <trkpt lat="63.93330" lon="-19.16860"><ele>1060</ele><name>Hrafntinnusker Obsidian Ridge</name></trkpt>
+      <trkpt lat="63.85760" lon="-19.22750"><ele>540</ele><name>Alftavatn Lake</name></trkpt>
+      <trkpt lat="63.82860" lon="-19.22790"><ele>535</ele><name>Hvanngil</name></trkpt>
+      <trkpt lat="63.76640" lon="-19.37360"><ele>480</ele><name>Emstrur Botnar</name></trkpt>
+      <trkpt lat="63.68080" lon="-19.48320"><ele>220</ele><name>Thorsmork Langidalur</name></trkpt>
+      <trkpt lat="63.63170" lon="-19.44720"><ele>1050</ele><name>Fimmvorduhals Magni & Modi Craters</name></trkpt>
+      <trkpt lat="63.53200" lon="-19.51130"><ele>30</ele><name>Skogafoss Finish</name></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
