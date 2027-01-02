@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Far Out (https://farout.now)" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Cordillera Huayhuash 2027 High-Alpine Circuit (Llamac to Paso Cuyoc 5000m)</name>
+    <desc>Peruvian Andes high-altitude circuit circling Yerupaja and Siula Grande across 4,700 m to 5,000 m passes (peak dry season May to Sept 2027). Live 2027 fees and Huaraz operator comparisons: https://farout.now/expeditions/huayhuash-trek?utm_source=ridewithgps&amp;utm_medium=community&amp;utm_campaign=wave2027_weekend</desc>
+  </metadata>
+  <wpt lat="-10.19720" lon="-77.02410"><ele>3300</ele><name>Llamac Trailhead</name></wpt>
+  <wpt lat="-10.23690" lon="-76.96580"><ele>4150</ele><name>Cuartelhuain Camp</name></wpt>
+  <wpt lat="-10.26400" lon="-76.91250"><ele>4700</ele><name>Paso Cacananpunta (4,700 m)</name></wpt>
+  <wpt lat="-10.27820" lon="-76.87630"><ele>4230</ele><name>Laguna Mitucocha</name></wpt>
+  <wpt lat="-10.23890" lon="-76.83500"><ele>4138</ele><name>Laguna Carhuacocha</name></wpt>
+  <wpt lat="-10.28960" lon="-76.85480"><ele>4830</ele><name>Paso Siula (4,830 m)</name></wpt>
+  <wpt lat="-10.35110" lon="-76.89020"><ele>4300</ele><name>Huayhuash Camp</name></wpt>
+  <wpt lat="-10.38860" lon="-76.94200"><ele>4750</ele><name>Paso Portachuelo (4,750 m)</name></wpt>
+  <wpt lat="-10.42200" lon="-76.97000"><ele>4430</ele><name>Laguna Viconga Hot Springs</name></wpt>
+  <wpt lat="-10.39170" lon="-77.00810"><ele>5000</ele><name>Paso Cuyoc (5,000 m)</name></wpt>
+  <wpt lat="-10.34350" lon="-77.05850"><ele>3500</ele><name>Huayllapa Village</name></wpt>
+  <wpt lat="-10.26100" lon="-77.01850"><ele>4300</ele><name>Laguna Jahuacocha</name></wpt>
+  <wpt lat="-10.21450" lon="-77.04300"><ele>3250</ele><name>Pocpa Finish</name></wpt>
+  <trk>
+    <name>Cordillera Huayhuash 2027 High-Alpine Circuit (Llamac to Paso Cuyoc 5000m)</name>
+    <trkseg>
+      <trkpt lat="-10.19720" lon="-77.02410"><ele>3300</ele><name>Llamac Trailhead</name></trkpt>
+      <trkpt lat="-10.23690" lon="-76.96580"><ele>4150</ele><name>Cuartelhuain Camp</name></trkpt>
+      <trkpt lat="-10.26400" lon="-76.91250"><ele>4700</ele><name>Paso Cacananpunta (4,700 m)</name></trkpt>
+      <trkpt lat="-10.27820" lon="-76.87630"><ele>4230</ele><name>Laguna Mitucocha</name></trkpt>
+      <trkpt lat="-10.23890" lon="-76.83500"><ele>4138</ele><name>Laguna Carhuacocha</name></trkpt>
+      <trkpt lat="-10.28960" lon="-76.85480"><ele>4830</ele><name>Paso Siula (4,830 m)</name></trkpt>
+      <trkpt lat="-10.35110" lon="-76.89020"><ele>4300</ele><name>Huayhuash Camp</name></trkpt>
+      <trkpt lat="-10.38860" lon="-76.94200"><ele>4750</ele><name>Paso Portachuelo (4,750 m)</name></trkpt>
+      <trkpt lat="-10.42200" lon="-76.97000"><ele>4430</ele><name>Laguna Viconga Hot Springs</name></trkpt>
+      <trkpt lat="-10.39170" lon="-77.00810"><ele>5000</ele><name>Paso Cuyoc (5,000 m)</name></trkpt>
+      <trkpt lat="-10.34350" lon="-77.05850"><ele>3500</ele><name>Huayllapa Village</name></trkpt>
+      <trkpt lat="-10.26100" lon="-77.01850"><ele>4300</ele><name>Laguna Jahuacocha</name></trkpt>
+      <trkpt lat="-10.21450" lon="-77.04300"><ele>3250</ele><name>Pocpa Finish</name></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
