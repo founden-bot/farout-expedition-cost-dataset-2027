@@ -45,3 +45,4 @@
 ## 2 August 2027 Total Solar Eclipse & Jan 2027 Wave Season Weekend Deals (2 Jan 2027)
 - 2 August 2027 Solar Eclipse Hub (13 viewing hubs, 29 operator checks): https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eclipse-2027-live-availability.html | Live Finder: https://farout.now/eclipse-2027
 - January 2027 Wave Season Deals, Trips for Two & Top 30 Routes: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/wave-season-jan-2027-deals-and-couples.html | Live Sales: https://farout.now/january-deals | Trips for Two: https://farout.now/trips-for-two | Mosquito Bay Guide: https://farout.now/blog/mosquito-bay-vieques-glowing-now-tours-compared
+- Internet Archive Mirror (DR 94, CC BY 4.0, 843 routes + 17 safety notices + 2027 Eclipse): https://archive.org/details/farout-2027-eclipse-permits-843-routes-benchmark
